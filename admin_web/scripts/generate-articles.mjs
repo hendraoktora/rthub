@@ -156,6 +156,7 @@ for (const article of articles) {
   if (!fs.existsSync(slugDir)) fs.mkdirSync(slugDir, { recursive: true });
 
   const articleUrl = `${SITE_URL}/artikel/${article.slug}`;
+  const articleImageUrl = article.image ? `${SITE_URL}${article.image}` : `${SITE_URL}/rthub_logo.png`;
   const related = articles.filter((a) => a.slug !== article.slug).slice(0, 3);
 
   const jsonLd = {
@@ -165,6 +166,7 @@ for (const article of articles) {
         '@type': 'Article',
         headline: article.title,
         description: article.description,
+        image: articleImageUrl,
         inLanguage: 'id-ID',
         datePublished: article.publishedAt,
         dateModified: article.updatedAt,
@@ -252,12 +254,14 @@ for (const article of articles) {
   <meta property="og:title" content="${esc(article.metaTitle || article.title)}" />
   <meta property="og:description" content="${esc(article.description)}" />
   <meta property="og:url" content="${articleUrl}" />
+  <meta property="og:image" content="${articleImageUrl}" />
   <meta property="article:published_time" content="${article.publishedAt}" />
   <meta property="article:modified_time" content="${article.updatedAt}" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${esc(article.metaTitle || article.title)}" />
   <meta name="twitter:description" content="${esc(article.description)}" />
+  <meta name="twitter:image" content="${articleImageUrl}" />
 
   <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
   <link rel="icon" type="image/png" href="/rthub_icon.png" />
@@ -351,6 +355,17 @@ for (const article of articles) {
         <div class="qa-label">📌 Ringkasan Cepat (Inti Jawaban)</div>
         <p>${esc(article.quickAnswer)}</p>
       </div>
+      ${
+        article.image
+          ? `<figure style="margin:0 0 28px;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;"><img src="${esc(
+              article.image
+            )}" alt="${esc(
+              article.imageAlt || article.title
+            )}" style="width:100%;height:auto;display:block;" loading="eager" /><figcaption style="padding:10px 16px;font-size:12px;color:var(--muted);border-top:1px solid #eef1ea;">${esc(
+              article.imageAlt || article.title
+            )}</figcaption></figure>`
+          : ''
+      }
 
       <div class="article-body">
         ${sectionsHtml}

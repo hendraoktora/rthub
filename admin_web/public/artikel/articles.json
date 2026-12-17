@@ -1,5 +1,157 @@
 [
   {
+    "slug": "aplikasi-laporan-kas-rt",
+    "title": "Aplikasi Laporan Kas RT: Laporan Rapi Tanpa Rekap Excel",
+    "metaTitle": "Aplikasi Laporan Kas RT Otomatis: Saldo Terhitung Sendiri, Siap Cetak & Share WhatsApp | RT Hub",
+    "description": "Aplikasi laporan kas RT untuk bendahara: catat pemasukan & pengeluaran, saldo terhitung otomatis, laporan siap cetak dan dibagikan ke grup WhatsApp warga. Iuran QRIS masuk 100% utuh. Coba demo gratis.",
+    "keywords": "aplikasi laporan kas RT, aplikasi kas RT, laporan kas RT otomatis, aplikasi bendahara RT, aplikasi iuran warga QRIS, RT Hub",
+    "category": "Aplikasi Kas RT",
+    "readTime": "5 menit baca",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "author": "Tim Editorial RT Hub Indonesia",
+    "image": "/artikel/images/aplikasi-laporan-kas-rt.png",
+    "imageAlt": "Aplikasi laporan kas RT otomatis RT Hub dengan tampilan saldo kas, mutasi realtime, dan iuran warga QRIS 100% utuh",
+    "quickAnswer": "Aplikasi laporan kas RT adalah sistem digital untuk mencatat pemasukan dan pengeluaran kas RT, menghitung saldo secara otomatis, dan menghasilkan laporan yang siap dicetak atau dibagikan ke grup WhatsApp warga. Dengan RT Hub (rthub.id), setiap transaksi yang dicatat langsung memperbarui saldo dan laporan tanpa rumus Excel.",
+    "excerpt": "Catat pemasukan & pengeluaran kas RT tanpa rekap Excel manual. Saldo terhitung otomatis, iuran QRIS masuk 100% utuh, laporan siap cetak & share ke grup WhatsApp warga.",
+    "sections": [
+      {
+        "heading": "Kenapa Laporan Kas RT Manual Sering Bermasalah?",
+        "paragraphs": [
+          "Bendahara RT yang masih memakai buku tulis atau Excel biasanya menghadapi masalah yang sama setiap bulan:"
+        ],
+        "bullets": [
+          "<strong>Saldo tidak pernah cocok</strong> — satu transaksi lupa dicatat, selisihnya baru ketahuan saat rapat warga.",
+          "<strong>Rekap akhir bulan makan waktu</strong> — menyalin catatan harian menjadi laporan bulanan bisa memakan waktu berjam-jam.",
+          "<strong>Warga sulit percaya</strong> — laporan yang hanya dibacakan lisan mudah dipertanyakan.",
+          "<strong>Serah terima bendahara rawan hilang data</strong> — file Excel tersimpan di laptop pribadi pengurus lama."
+        ]
+      },
+      {
+        "heading": "Fitur Aplikasi Laporan Kas RT yang Wajib Ada",
+        "paragraphs": [
+          "Sebelum memilih sistem pembukuan untuk lingkungan, pastikan aplikasi laporan kas RT yang Anda pakai memiliki 6 fitur inti berikut:"
+        ],
+        "table": {
+          "headers": [
+            "Fitur",
+            "Manfaat untuk Bendahara"
+          ],
+          "rows": [
+            [
+              "Catat pemasukan & pengeluaran",
+              "Semua mutasi kas tercatat rapi per kategori"
+            ],
+            [
+              "Saldo terhitung otomatis",
+              "Tidak ada lagi selisih hitung manual"
+            ],
+            [
+              "Iuran warga via QRIS",
+              "Warga bayar dari HP, status lunas tercatat sendiri"
+            ],
+            [
+              "Laporan siap cetak",
+              "Format rapi untuk ditempel di pos atau dibacakan di rapat"
+            ],
+            [
+              "Share ke grup WhatsApp",
+              "Transparansi ke warga dalam satu ketukan"
+            ],
+            [
+              "Ekspor Excel / PDF",
+              "Untuk arsip dan LPJ akhir tahun"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Cara Membuat Laporan Kas RT Otomatis dalam 3 Langkah",
+        "paragraphs": [
+          "Di <strong>RT Hub</strong>, uang iuran warga yang dibayar via QRIS <strong>masuk 100% utuh</strong> ke rekening atau QRIS resmi bendahara RT — tidak dipotong biaya platform. Cara kerjanya cukup 3 langkah:"
+        ],
+        "bullets": [
+          "<strong>1. Catat transaksi</strong> — masukkan pemasukan (iuran, sumbangan) dan pengeluaran (kebersihan, keamanan, kegiatan) begitu terjadi.",
+          "<strong>2. Saldo terhitung sendiri</strong> — sistem menjumlahkan seluruh mutasi secara realtime, bendahara tinggal memeriksa.",
+          "<strong>3. Bagikan laporan</strong> — cetak untuk papan pengumuman, atau kirim ringkasannya ke grup WhatsApp warga."
+        ]
+      },
+      {
+        "heading": "Aplikasi Laporan Kas RT vs Excel: Mana yang Lebih Baik?",
+        "paragraphs": [
+          "Hasilnya, laporan kas bulanan yang biasanya butuh semalam rekap bisa selesai dalam hitungan menit. Untuk laporan tahunan, baca juga <a href=\"/artikel/lpj-akhir-tahun-bendahara-rt\" style=\"color:#2261e8;font-weight:700;text-decoration:underline;\">panduan LPJ akhir tahun bendahara RT</a>."
+        ],
+        "table": {
+          "headers": [
+            "Aspek",
+            "Excel / Buku Tulis",
+            "Aplikasi Kas RT (RT Hub)"
+          ],
+          "rows": [
+            [
+              "Hitung saldo",
+              "Manual, rawan selisih",
+              "Otomatis"
+            ],
+            [
+              "Catat iuran warga",
+              "Cek mutasi satu-satu",
+              "QRIS tercatat sendiri"
+            ],
+            [
+              "Laporan bulanan",
+              "Rekap ulang berjam-jam",
+              "Siap cetak & share"
+            ],
+            [
+              "Transparansi warga",
+              "Dibacakan lisan",
+              "Dibagikan ke grup WhatsApp"
+            ],
+            [
+              "Serah terima pengurus",
+              "File bisa hilang",
+              "Data tersimpan aman di sistem"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Harga Paket RT Hub",
+        "paragraphs": [
+          "Excel tetap cocok untuk RT kecil dengan transaksi sangat sedikit. Begitu iuran rutin puluhan KK dan warga mulai menuntut transparansi, aplikasi laporan kas RT jauh lebih hemat waktu.",
+          "<strong>Paket RT Hub:</strong>"
+        ],
+        "bullets": [
+          "<strong>Basic (Bulan Pertama)</strong> — Gratis bulan pertama, untuk mulai mencatat kas dan iuran warga.",
+          "<strong>Pro Rp 99.000/bulan</strong> — Fitur lengkap termasuk ekspor laporan Excel/PDF untuk LPJ akhir tahun."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Apa itu aplikasi laporan kas RT?",
+        "a": "Aplikasi laporan kas RT adalah sistem digital untuk mencatat pemasukan dan pengeluaran kas RT, menghitung saldo otomatis, dan membuat laporan siap cetak atau dibagikan ke warga."
+      },
+      {
+        "q": "Apakah laporan kas RT bisa dibagikan ke WhatsApp?",
+        "a": "Bisa. Di RT Hub laporan ringkas siap dibagikan ke grup WhatsApp warga, dan versi lengkapnya siap dicetak atau diekspor ke Excel/PDF."
+      },
+      {
+        "q": "Apakah uang iuran QRIS dipotong?",
+        "a": "Tidak. Di RT Hub uang kas masuk 100% utuh ke rekening atau QRIS resmi milik bendahara RT masing-masing."
+      },
+      {
+        "q": "Berapa harga aplikasi kas RT Hub?",
+        "a": "Paket Basic gratis bulan pertama. Paket Pro Rp 99.000 per bulan dengan fitur ekspor laporan untuk LPJ akhir tahun."
+      },
+      {
+        "q": "Apakah bendahara yang tidak bisa Excel bisa pakai?",
+        "a": "Bisa. Bendahara cukup mencatat pemasukan dan pengeluaran; saldo dan laporan dihitung sistem secara otomatis, tanpa rumus."
+      }
+    ]
+  },
+  {
     "slug": "lpj-akhir-tahun-bendahara-rt",
     "title": "Panduan & Contoh LPJ Akhir Tahun Bendahara RT (Siap Rapat Warga)",
     "metaTitle": "Contoh LPJ Akhir Tahun Bendahara RT & Format Laporan Kas 2026 | RT Hub",
@@ -71,7 +223,7 @@
       {
         "heading": "Cara Menyusun LPJ Otomatis Tanpa Rekap Manual dengan RT Hub",
         "paragraphs": [
-          "Dengan aplikasi kas RT seperti <strong>RT Hub (rthub.id)</strong>, bendahara tidak perlu lagi merekap ulang di akhir tahun. Setiap pembayaran iuran warga via QRIS/transfer maupun tunai langsung masuk ke buku kas digital secara realtime.",
+          "Dengan <a href=\"/artikel/aplikasi-laporan-kas-rt\" style=\"color:#2261e8;font-weight:700;text-decoration:underline;\">aplikasi laporan kas RT</a> seperti <strong>RT Hub (rthub.id)</strong>, bendahara tidak perlu lagi merekap ulang di akhir tahun. Setiap pembayaran iuran warga via QRIS/transfer maupun tunai langsung masuk ke buku kas digital secara realtime.",
           "Saat Desember tiba, bendahara cukup membuka <strong>Portal Pengurus RT Hub</strong> lalu klik ekspor laporan ke <strong>Excel atau PDF</strong>. Seluruh grafik arus kas, mutasi bulanan, dan daftar lunas/tunggakan langsung tersaji rapi siap dibagikan ke warga."
         ]
       }

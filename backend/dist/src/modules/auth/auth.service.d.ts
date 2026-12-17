@@ -45,6 +45,8 @@ export declare class AuthService {
         id: string;
         nomorRt: string;
         nomorRw: string;
+        tipeLingkungan: import(".prisma/client").$Enums.TipeLingkungan;
+        namaKawasan: string;
         namaKelurahan: string;
         kecamatan: string;
         kota: string;

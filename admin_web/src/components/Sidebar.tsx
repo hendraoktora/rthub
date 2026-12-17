@@ -16,19 +16,23 @@ import {
   Building2,
   Sliders,
   ShieldAlert,
-  Shield
+  Shield,
+  Car,
+  BedDouble
 } from 'lucide-react';
+import { getEnvironmentConfig } from '../config/environmentConfig';
 
 interface SidebarProps {
   activeTab: string;
   setActiveTab: (tab: string) => void;
   role: string;
-  user: { name: string; role: string; email?: string | null; wilayah: string };
+  user: { name: string; role: string; email?: string | null; wilayah: string; tipeLingkungan?: 'RT' | 'RUKO' | 'KOS' };
   onLogout: () => void;
 }
 
-export const Sidebar: React.FC<SidebarProps> = ({ activeTab, setActiveTab, role, onLogout }) => {
+export const Sidebar: React.FC<SidebarProps> = ({ activeTab, setActiveTab, role, user, onLogout }) => {
   const isSuperadmin = role === 'SUPERADMIN';
+  const envCfg = getEnvironmentConfig(user?.tipeLingkungan);
 
   // Navigation icons matching the Pinterest vertical floating rail
   const menuItems = [
@@ -39,21 +43,27 @@ export const Sidebar: React.FC<SidebarProps> = ({ activeTab, setActiveTab, role,
     { id: 'revenue', label: 'Laporan Pendapatan & MRR', icon: TrendingUp, roles: ['SUPERADMIN'] },
     { id: 'addons_rt', label: 'Lisensi & Langganan RT Pro', icon: Crown, roles: ['SUPERADMIN'] },
 
-    // RT Operational items
-    { id: 'dashboard', label: 'Buku Kas & Transparansi RT', icon: LayoutGrid, roles: ['ADMIN_RT', 'BENDAHARA', 'BENDAHARA_RT', 'WARGA'] },
-    { id: 'lapak_warga', label: 'Lapak UMKM Warga', icon: Store, roles: ['ADMIN_RT', 'SEKRETARIS', 'SEKRETARIS_RT', 'BENDAHARA', 'BENDAHARA_RT', 'SECURITY', 'WARGA'] },
-    { id: 'warga', label: 'Data Warga & Rumah', icon: Users, roles: ['ADMIN_RT', 'SEKRETARIS', 'SEKRETARIS_RT'] },
-    { id: 'tagihan', label: 'Tagihan & Billing IPL', icon: Receipt, roles: ['ADMIN_RT', 'BENDAHARA', 'BENDAHARA_RT'] },
-    { id: 'agenda_rt', label: 'Agenda Kegiatan RT', icon: Calendar, roles: ['ADMIN_RT', 'SEKRETARIS', 'SEKRETARIS_RT', 'WARGA'] },
-    { id: 'berita_rt', label: 'Informasi & Pengumuman', icon: Megaphone, roles: ['ADMIN_RT', 'SEKRETARIS', 'SEKRETARIS_RT', 'WARGA'] },
-    { id: 'ronda', label: 'Jadwal Ronda Warga', icon: Moon, roles: ['ADMIN_RT', 'SEKRETARIS', 'SEKRETARIS_RT', 'WARGA'] },
-    { id: 'lapor_rt', label: 'Lapor & Keluhan RT', icon: MessageSquarePlus, roles: ['ADMIN_RT', 'SEKRETARIS', 'SEKRETARIS_RT', 'BENDAHARA', 'BENDAHARA_RT', 'SECURITY', 'WARGA'] },
-    { id: 'setting_iuran', label: 'Pengaturan Iuran & Rekening', icon: Sliders, roles: ['BENDAHARA', 'BENDAHARA_RT'] },
-    { id: 'security', label: 'Absensi & Lapor Patroli', icon: Shield, roles: ['SECURITY'] },
-    { id: 'panic_alert', label: '🚨 Panic Alert Warga', icon: ShieldAlert, roles: ['ADMIN_RT', 'SECURITY', 'BENDAHARA', 'BENDAHARA_RT', 'WARGA'] },
+    // Operational items (auto-filtered & relabeled by tipeLingkungan: RT / RUKO / KOS)
+    { id: 'dashboard', label: envCfg.tabLabels.dashboard || 'Buku Kas & Transparansi', icon: LayoutGrid, roles: ['ADMIN_RT', 'BENDAHARA', 'BENDAHARA_RT', 'WARGA'] },
+    { id: 'parkir_ruko', label: envCfg.tabLabels.parkir_ruko || 'Parkir Keluar-Masuk & Setoran', icon: Car, roles: ['ADMIN_RT', 'BENDAHARA', 'BENDAHARA_RT', 'SECURITY'] },
+    { id: 'kamar_kos', label: envCfg.tabLabels.kamar_kos || 'Manajemen Kamar & Sewa Kos', icon: BedDouble, roles: ['ADMIN_RT', 'BENDAHARA', 'BENDAHARA_RT', 'SEKRETARIS', 'SEKRETARIS_RT'] },
+    { id: 'lapak_warga', label: envCfg.tabLabels.lapak_warga || 'Lapak UMKM Warga', icon: Store, roles: ['ADMIN_RT', 'SEKRETARIS', 'SEKRETARIS_RT', 'BENDAHARA', 'BENDAHARA_RT', 'SECURITY', 'WARGA'] },
+    { id: 'warga', label: envCfg.tabLabels.warga || 'Data Warga & Rumah', icon: Users, roles: ['ADMIN_RT', 'SEKRETARIS', 'SEKRETARIS_RT'] },
+    { id: 'tagihan', label: envCfg.tabLabels.tagihan || 'Tagihan & Billing IPL', icon: Receipt, roles: ['ADMIN_RT', 'BENDAHARA', 'BENDAHARA_RT'] },
+    { id: 'agenda_rt', label: envCfg.tabLabels.agenda_rt || 'Agenda Kegiatan', icon: Calendar, roles: ['ADMIN_RT', 'SEKRETARIS', 'SEKRETARIS_RT', 'WARGA'] },
+    { id: 'berita_rt', label: envCfg.tabLabels.berita_rt || 'Informasi & Pengumuman', icon: Megaphone, roles: ['ADMIN_RT', 'SEKRETARIS', 'SEKRETARIS_RT', 'WARGA'] },
+    { id: 'ronda', label: envCfg.tabLabels.ronda || 'Jadwal Ronda Warga', icon: Moon, roles: ['ADMIN_RT', 'SEKRETARIS', 'SEKRETARIS_RT', 'WARGA'] },
+    { id: 'lapor_rt', label: envCfg.tabLabels.lapor_rt || 'Lapor & Keluhan', icon: MessageSquarePlus, roles: ['ADMIN_RT', 'SEKRETARIS', 'SEKRETARIS_RT', 'BENDAHARA', 'BENDAHARA_RT', 'SECURITY', 'WARGA'] },
+    { id: 'setting_iuran', label: envCfg.tabLabels.setting_iuran || 'Pengaturan Iuran & Rekening', icon: Sliders, roles: ['ADMIN_RT', 'BENDAHARA', 'BENDAHARA_RT'] },
+    { id: 'security', label: envCfg.tabLabels.security || 'Absensi & Lapor Patroli', icon: Shield, roles: ['SECURITY'] },
+    { id: 'panic_alert', label: '🚨 Panic Alert Darurat', icon: ShieldAlert, roles: ['ADMIN_RT', 'SECURITY', 'BENDAHARA', 'BENDAHARA_RT', 'WARGA'] },
   ];
 
-  const allowedItems = menuItems.filter((item) => item.roles.includes(role));
+  const allowedItems = menuItems.filter(
+    (item) =>
+      item.roles.includes(role) &&
+      (isSuperadmin || envCfg.allowedTabs.includes(item.id))
+  );
 
   return (
     <aside className="w-20 my-4 ml-4 shrink-0 flex flex-col justify-between items-center py-5 bg-white rounded-3xl border border-slate-200/80 shadow-[0_8px_30px_rgb(0,0,0,0.04)] z-30 transition-all">

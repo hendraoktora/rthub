@@ -18,9 +18,12 @@ import { LaporRT } from './pages/LaporRT';
 import { LapakWarga } from './pages/LapakWarga';
 import { AgendaManagement } from './pages/AgendaManagement';
 import { BeritaManagement } from './pages/BeritaManagement';
+import { ParkirManagement } from './pages/ParkirManagement';
+import { KamarKosManagement } from './pages/KamarKosManagement';
 import { Login } from './pages/Login';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { api, UserSession } from './services/api';
+import { getEnvironmentConfig } from './config/environmentConfig';
 
 export default function App() {
   const [user, setUser] = useState<UserSession | null>(null);
@@ -77,8 +80,14 @@ export default function App() {
         return { title: 'Laporan Pendapatan & MRR Platform', subtitle: 'Analisis Monthly Recurring Revenue (MRR) dari langganan RT Pro & pendapatan iklan sponsor' };
       case 'addons_rt':
         return { title: 'Manajemen Lisensi & Langganan RT Pro', subtitle: 'Monitoring status masa aktif RT Pro, trial 7 hari, dan peringatan auto-deaktivasi' };
-      case 'dashboard':
-        return { title: 'Buku Kas & Keuangan RT', subtitle: `Pencatatan kas masuk (Bank/Transfer & Tunai) serta transparansi publik (${user.wilayah})` };
+      case 'dashboard': {
+        const env = getEnvironmentConfig(user.tipeLingkungan);
+        return { title: env.dashboardTitle, subtitle: `${env.badge} • Pencatatan kas masuk (Bank/QRIS & Tunai) serta transparansi (${user.wilayah})` };
+      }
+      case 'parkir_ruko':
+        return { title: 'Parkir Keluar-Masuk & Setoran Shift', subtitle: `Pencatatan kendaraan masuk/keluar, tarif dinamis (flat/progresif), dan setor otomatis ke Buku Kas (${user.wilayah})` };
+      case 'kamar_kos':
+        return { title: 'Manajemen Kamar & Sewa Kos', subtitle: `Pantau status kamar terisi/kosong, jatuh tempo sewa, dan pencatatan lunas otomatis (${user.wilayah})` };
       case 'agenda_rt':
         return { title: 'Agenda Kegiatan Lingkungan RT', subtitle: `Jadwal kerja bakti, rapat pleno, dan posyandu (${user.wilayah})` };
       case 'berita_rt':
@@ -136,6 +145,8 @@ export default function App() {
             {activeTab === 'revenue' && <SuperadminRevenue />}
             {activeTab === 'addons_rt' && <SuperadminAddons />}
             {activeTab === 'dashboard' && <DashboardOverview user={user} />}
+            {activeTab === 'parkir_ruko' && <ParkirManagement />}
+            {activeTab === 'kamar_kos' && <KamarKosManagement />}
             {activeTab === 'agenda_rt' && <AgendaManagement user={user} />}
             {activeTab === 'berita_rt' && <BeritaManagement user={user} />}
             {activeTab === 'warga' && <WargaManagement user={user} />}

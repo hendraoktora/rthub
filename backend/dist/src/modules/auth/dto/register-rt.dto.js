@@ -46,15 +46,27 @@ __decorate([
     __metadata("design:type", String)
 ], RegisterRtDto.prototype, "password", void 0);
 __decorate([
-    (0, swagger_1.ApiProperty)({ example: '03', description: 'Nomor RT (e.g. 01, 03)' }),
+    (0, swagger_1.ApiPropertyOptional)({ example: 'RT', enum: ['RT', 'RUKO', 'KOS'], description: 'Tipe lingkungan: RT, RUKO, atau KOS' }),
+    (0, class_validator_1.IsOptional)(),
     (0, class_validator_1.IsString)(),
-    (0, class_validator_1.IsNotEmpty)(),
+    __metadata("design:type", String)
+], RegisterRtDto.prototype, "tipeLingkungan", void 0);
+__decorate([
+    (0, swagger_1.ApiPropertyOptional)({ example: 'Ruko Grand Galaxy City', description: 'Nama kawasan ruko atau nama kos-kosan' }),
+    (0, class_validator_1.IsOptional)(),
+    (0, class_validator_1.IsString)(),
+    __metadata("design:type", String)
+], RegisterRtDto.prototype, "namaKawasan", void 0);
+__decorate([
+    (0, swagger_1.ApiPropertyOptional)({ example: '03', description: 'Nomor RT (wajib untuk tipe RT, opsional untuk RUKO/KOS)' }),
+    (0, class_validator_1.IsOptional)(),
+    (0, class_validator_1.IsString)(),
     __metadata("design:type", String)
 ], RegisterRtDto.prototype, "nomorRt", void 0);
 __decorate([
-    (0, swagger_1.ApiProperty)({ example: '05', description: 'Nomor RW (e.g. 01, 05)' }),
+    (0, swagger_1.ApiPropertyOptional)({ example: '05', description: 'Nomor RW (wajib untuk tipe RT, opsional untuk RUKO/KOS)' }),
+    (0, class_validator_1.IsOptional)(),
     (0, class_validator_1.IsString)(),
-    (0, class_validator_1.IsNotEmpty)(),
     __metadata("design:type", String)
 ], RegisterRtDto.prototype, "nomorRw", void 0);
 __decorate([

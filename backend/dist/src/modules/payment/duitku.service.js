@@ -299,8 +299,15 @@ let DuitkuService = DuitkuService_1 = class DuitkuService {
         }
     }
     async createSubscriptionCheckout(dto) {
-        const nominalTotal = Math.round(Number(dto.amount) || 99000);
-        const planName = dto.planName || 'Paket RT Pro (Langganan 1 Bulan)';
+        const tipe = (dto.tipeLingkungan || 'RT').toUpperCase();
+        const defaultAmountByTipe = tipe === 'RUKO' ? 199000 : tipe === 'KOS' ? 49000 : 99000;
+        const defaultPlanByTipe = tipe === 'RUKO'
+            ? 'Paket Kawasan Ruko Pro (Langganan 1 Bulan)'
+            : tipe === 'KOS'
+                ? 'Paket Kos Starter (Langganan 1 Bulan)'
+                : 'Paket RT Pro (Langganan 1 Bulan)';
+        const nominalTotal = Math.round(Number(dto.amount) || defaultAmountByTipe);
+        const planName = dto.planName || defaultPlanByTipe;
         const rtName = dto.rtName || 'RT Komunitas';
         const customerName = dto.customerName || 'Pengurus RT';
         const customerEmail = dto.customerEmail || 'support@rthub.id';

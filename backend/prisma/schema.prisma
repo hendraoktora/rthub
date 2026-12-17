@@ -68,6 +68,12 @@ enum StatusAlert {
   RESOLVED
 }
 
+enum TipeLingkungan {
+  RT
+  RUKO
+  KOS
+}
+
 // -------------------------------------------------------------
 // WILAYAH & STRUKTUR HIERARKI
 // -------------------------------------------------------------
@@ -111,13 +117,16 @@ model RW {
 }
 
 model RT {
-  id          String   @id @default(uuid())
-  nomor       String   @db.VarChar(10) // e.g. "01", "03"
-  namaJalan   String?  @db.VarChar(150)
-  skDokumenUrl String? @db.LongText
-  rwId        String
-  createdAt   DateTime @default(now())
-  updatedAt   DateTime @updatedAt
+  id             String         @id @default(uuid())
+  nomor          String         @db.VarChar(20) // e.g. "01", "03", atau kode kawasan RUKO/KOS
+  tipeLingkungan TipeLingkungan @default(RT)
+  namaKawasan    String?        @db.VarChar(150) // e.g. "Ruko Grand Galaxy", "Kost Putri Melati"
+  namaJalan      String?        @db.VarChar(150)
+  skDokumenUrl   String?        @db.LongText
+  parkirTarifConfig Json?       // Tarif parkir dinamis (Flat / Progresif) untuk kawasan RUKO
+  rwId           String
+  createdAt      DateTime       @default(now())
+  updatedAt      DateTime       @updatedAt
 
   // Rekening Bank & QRIS Kas RT (Direct Transfer Warga)
   namaBank        String?  @db.VarChar(50)   // e.g. "BCA", "Mandiri", "BRI"
@@ -139,6 +148,8 @@ model RT {
   absensiSecurity AbsensiSecurity[]
   laporanWarga LaporanWarga[]
   systemFeeLogs SystemFeeLog[]
+  parkirLogs   ParkirLog[]
+  kamarKos     KamarKos[]
 
   @@unique([nomor, rwId])
 }
@@ -498,4 +509,60 @@ model LaporanWarga {
 
   user        User          @relation(fields: [userId], references: [id], onDelete: Cascade)
   rt          RT            @relation(fields: [rtId], references: [id], onDelete: Cascade)
+}
+
+// -------------------------------------------------------------
+// MODUL KHUSUS KAWASAN RUKO: PARKIR KELUAR-MASUK & SETORAN SHIFT
+// -------------------------------------------------------------
+model ParkirLog {
+  id                String    @id @default(uuid())
+  rtId              String
+  petugasId         String?
+  petugasNama       String?   @db.VarChar(100)
+  platNomor         String    @db.VarChar(25)
+  jenisKendaraan    String    @default("MOTOR") @db.VarChar(20) // MOTOR, MOBIL, BOX
+  isMemberTenant    Boolean   @default(false)
+  waktuMasuk        DateTime  @default(now())
+  waktuKeluar       DateTime?
+  durasiMenit       Int?
+  tarif             Int       @default(0)
+  metodeBayar       String    @default("CASH") @db.VarChar(20) // CASH, QRIS, MEMBER
+  status            String    @default("PARKIR") @db.VarChar(20) // PARKIR, SELESAI
+  sudahDisetorKeKas Boolean   @default(false)
+  catatan           String?   @db.VarChar(255)
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  rt                RT        @relation(fields: [rtId], references: [id], onDelete: Cascade)
+
+  @@index([rtId, status])
+  @@index([rtId, waktuMasuk])
+}
+
+// -------------------------------------------------------------
+// MODUL KHUSUS KOS-KOSAN: MANAJEMEN KAMAR & SEWA BULANAN
+// -------------------------------------------------------------
+model KamarKos {
+  id                String    @id @default(uuid())
+  rtId              String
+  nomorKamar        String    @db.VarChar(30)
+  lantai            String?   @db.VarChar(20)
+  tipeKamar         String?   @db.VarChar(50) // Standard, AC, VIP
+  hargaSewaBulanan  Int       @default(0)
+  status            String    @default("KOSONG") @db.VarChar(20) // KOSONG, TERISI, BOOKING, PERBAIKAN
+  namaPenghuni      String?   @db.VarChar(120)
+  noHpPenghuni      String?   @db.VarChar(25)
+  tanggalJatuhTempo Int       @default(1) // Tanggal 1-28 setiap bulan
+  statusBayarBulanIni String  @default("BELUM") @db.VarChar(20) // LUNAS, BELUM, TELAT
+  fasilitas         String?   @db.VarChar(255)
+  // IoT-ready optional fields (Smart Lock / Smart MCB Tuya)
+  smartLockDeviceId String?   @db.VarChar(100)
+  smartMcbDeviceId  String?   @db.VarChar(100)
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  rt                RT        @relation(fields: [rtId], references: [id], onDelete: Cascade)
+
+  @@unique([rtId, nomorKamar])
+  @@index([rtId, status])
 }

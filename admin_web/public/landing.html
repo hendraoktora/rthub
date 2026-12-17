@@ -305,6 +305,25 @@ function handleGoToLogin() {
             <a class="btn btn-secondary magnetic" href="https://wa.me/6285280039433?text=Halo%20tim%20RT%20Hub%2C%20saya%20tertarik%20konsultasi%20paket%20Kelurahan%2FRW%20Mandiri." target="_blank" rel="noopener noreferrer">Konsultasi Wilayah</a>
           </article>
         </div>
+                <!-- PAKET KHUSUS KAWASAN RUKO & KOS-KOSAN -->
+        <div style="margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;">
+          <div style="background:#fff;border:1.5px solid #cbd5e1;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 24px rgba(15,23,42,0.04);">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-size:11px;font-weight:800;color:#0f766e;background:#ccfbf1;padding:4px 12px;border-radius:20px;">🏪 KAWASAN RUKO / KOMERSIAL</span>
+              <strong style="font-size:20px;color:#0f172a;font-family:var(--heading);">Rp 199.000 <small style="font-size:10px;color:#64748b;font-weight:500;">/ bln</small></strong>
+            </div>
+            <p style="font-size:12px;color:#475569;line-height:1.6;">Portal khusus pengelola ruko: <strong>Laporan Keluar-Masuk Parkir (Tarif Dinamis Flat/Progresif)</strong>, setor omzet parkir otomatis ke buku kas, tagihan IPL QRIS, CCTV &amp; absensi satpam.</p>
+            <button type="button" class="btn btn-secondary" style="min-height:42px;font-size:11px;margin-top:auto;" onclick="openRegisterWithTipe('RUKO')">Daftar Kawasan Ruko →</button>
+          </div>
+          <div style="background:#fff;border:1.5px solid #cbd5e1;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 24px rgba(15,23,42,0.04);">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-size:11px;font-weight:800;color:#1d4ed8;background:#dbeafe;padding:4px 12px;border-radius:20px;">🛏️ KOS-KOSAN / KONTRAKAN</span>
+              <strong style="font-size:20px;color:#0f172a;font-family:var(--heading);">Rp 49.000 <small style="font-size:10px;color:#64748b;font-weight:500;">/ bln</small></strong>
+            </div>
+            <p style="font-size:12px;color:#475569;line-height:1.6;">Portal khusus pemilik kos (s.d. 15 kamar, Pro Rp 99rb unlimited): <strong>Manajemen Status Kamar (Terisi/Kosong)</strong>, jatuh tempo sewa, tagih WA 1 klik, QRIS tanpa potongan &amp; siap Add-on Smart Lock/MCB.</p>
+            <button type="button" class="btn btn-secondary" style="min-height:42px;font-size:11px;margin-top:auto;" onclick="openRegisterWithTipe('KOS')">Daftar Kos-kosan →</button>
+          </div>
+        </div>
         <div class="pricing-note">
           <span><svg class="icon"><use href="#i-check"/></svg> Kas RT Pokok 100% utuh tanpa potongan</span>
           <span><svg class="icon"><use href="#i-check"/></svg> Kas RT Warga 100% langsung masuk rekening/QRIS bendahara RT tanpa potongan</span>
@@ -495,10 +514,20 @@ function handleGoToLogin() {
   <dialog id="register-dialog" aria-labelledby="register-title" aria-describedby="register-intro" data-lenis-prevent>
     <button class="dialog-close" id="register-close" type="button" aria-label="Tutup pendaftaran RT">×</button>
     <div class="eyebrow">Mulai dari lingkungan Anda</div>
-    <h2 id="register-title">Daftarkan RT Anda.</h2>
-    <p id="register-intro">Buat akun pengurus dan ruang digital untuk RT Anda. Isi data sebagai Ketua RT atau pengurus yang ditunjuk.</p>
+    <h2 id="register-title">Daftarkan Lingkungan Anda.</h2>
+    <p id="register-intro">Pilih jenis lingkungan Anda (RT/RW, Kawasan Ruko, atau Kos-kosan). Fitur &amp; tampilan portal akan otomatis menyesuaikan.</p>
     <form id="register-form">
       <fieldset id="register-fields">
+        <label>Jenis Lingkungan
+          <select name="tipeLingkungan" id="register-tipe-select" style="width:100%;padding:10px 12px;border-radius:10px;border:1px solid #cbd5e1;background:#fff;font-weight:700;margin-top:4px;">
+            <option value="RT">🏘️ Lingkungan RT / RW (Rp 99rb/bln • Gratis Bln Ke-1)</option>
+            <option value="RUKO">🏪 Kawasan Ruko + Parkir Dinamis (Rp 199rb/bln)</option>
+            <option value="KOS">🛏️ Kos-kosan / Kontrakan (Mulai Rp 49rb/bln)</option>
+          </select>
+        </label>
+        <label id="register-kawasan-wrap" hidden>Nama Kawasan Ruko / Nama Kos
+          <input name="namaKawasan" id="register-kawasan-input" maxlength="140" placeholder="Contoh: Ruko Grand Galaxy / Kost Putri Melati">
+        </label>
         <label>Nama lengkap pengurus
           <input name="namaLengkap" required maxlength="100" autocomplete="name" placeholder="Nama lengkap Anda">
         </label>
@@ -513,7 +542,7 @@ function handleGoToLogin() {
           <input name="password" type="password" required minlength="6" maxlength="128" autocomplete="new-password" placeholder="Minimal 6 karakter" aria-describedby="register-password-help">
           <span class="field-help" id="register-password-help">Simpan kata sandi Anda untuk masuk ke Portal Pengurus.</span>
         </label>
-        <div class="register-row">
+        <div class="register-row" id="register-rtrw-row">
           <label>Nomor RT
             <input name="nomorRt" required maxlength="10" pattern="[0-9]+" inputmode="numeric" placeholder="03">
           </label>
@@ -1070,10 +1099,14 @@ function handleGoToLogin() {
     registerForm?.addEventListener('submit', async event => {
       event.preventDefault();
       if (registrationRequest || !register?.open) return;
-      const payload = {};
-      const required = ['namaLengkap', 'phone', 'password', 'nomorRt', 'nomorRw', 'namaKelurahan'];
+      const tipeLingkungan = registerForm.elements.namedItem('tipeLingkungan')?.value || 'RT';
+      const payload = { tipeLingkungan };
+      const required = tipeLingkungan === 'RT'
+        ? ['namaLengkap', 'phone', 'password', 'nomorRt', 'nomorRw', 'namaKelurahan']
+        : ['namaLengkap', 'phone', 'password', 'namaKawasan', 'namaKelurahan'];
       required.forEach(name => {
         const input = registerForm.elements.namedItem(name);
+        if (!input) return;
         const value = name === 'password' ? input.value : input.value.trim();
         input.setCustomValidity(value ? '' : 'Isi bagian ini terlebih dahulu.');
         if (name === 'password' && value.length < 6) input.setCustomValidity('Kata sandi minimal 6 karakter.');
@@ -1634,5 +1667,36 @@ function handleGoToLogin() {
     </svg>
     <span class="wa-text">Chat WhatsApp</span>
   </a>
+
+  <script>
+    (function () {
+      function syncRegFields() {
+        var sel = document.getElementById('register-tipe-select');
+        var rtrw = document.getElementById('register-rtrw-row');
+        var kwWrap = document.getElementById('register-kawasan-wrap');
+        var kwInput = document.getElementById('register-kawasan-input');
+        var rtInput = document.querySelector('#register-form input[name="nomorRt"]');
+        var rwInput = document.querySelector('#register-form input[name="nomorRw"]');
+        if (!sel) return;
+        var isRt = sel.value === 'RT';
+        if (rtrw) rtrw.hidden = !isRt;
+        if (rtInput) rtInput.required = isRt;
+        if (rwInput) rwInput.required = isRt;
+        if (kwWrap) kwWrap.hidden = isRt;
+        if (kwInput) {
+          kwInput.required = !isRt;
+          kwInput.placeholder = sel.value === 'RUKO' ? 'Contoh: Ruko Grand Galaxy City' : 'Contoh: Kost Putri Melati Bekasi';
+        }
+      }
+      document.getElementById('register-tipe-select')?.addEventListener('change', syncRegFields);
+      window.openRegisterWithTipe = function (tipe) {
+        var dlg = document.getElementById('register-dialog');
+        var sel = document.getElementById('register-tipe-select');
+        if (sel) { sel.value = tipe || 'RT'; syncRegFields(); }
+        if (dlg && typeof dlg.showModal === 'function') dlg.showModal();
+      };
+      syncRegFields();
+    })();
+  </script>
 </body>
 </html>

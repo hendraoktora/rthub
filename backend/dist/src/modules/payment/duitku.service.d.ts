@@ -47,6 +47,7 @@ export declare class DuitkuService {
     }>;
     createSubscriptionCheckout(dto: {
         rtId?: string;
+        tipeLingkungan?: 'RT' | 'RUKO' | 'KOS';
         planName?: string;
         amount?: number;
         rtName?: string;

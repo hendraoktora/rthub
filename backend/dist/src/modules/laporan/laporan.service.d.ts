@@ -62,8 +62,11 @@ export declare class LaporanService {
             createdAt: Date;
             updatedAt: Date;
             skDokumenUrl: string | null;
+            tipeLingkungan: import(".prisma/client").$Enums.TipeLingkungan;
+            namaKawasan: string | null;
             namaJalan: string | null;
             nomor: string;
+            parkirTarifConfig: import("@prisma/client/runtime/library").JsonValue | null;
             namaBank: string | null;
             nomorRekening: string | null;
             atasNamaRekening: string | null;
@@ -112,8 +115,11 @@ export declare class LaporanService {
             createdAt: Date;
             updatedAt: Date;
             skDokumenUrl: string | null;
+            tipeLingkungan: import(".prisma/client").$Enums.TipeLingkungan;
+            namaKawasan: string | null;
             namaJalan: string | null;
             nomor: string;
+            parkirTarifConfig: import("@prisma/client/runtime/library").JsonValue | null;
             namaBank: string | null;
             nomorRekening: string | null;
             atasNamaRekening: string | null;

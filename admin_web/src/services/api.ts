@@ -10,6 +10,8 @@ export interface UserSession {
   rtNomor?: string;
   rwNomor?: string;
   kelurahanNama?: string;
+  tipeLingkungan?: 'RT' | 'RUKO' | 'KOS';
+  namaKawasan?: string | null;
   wilayah: string;
   token: string;
 }
@@ -56,19 +58,26 @@ export const api = {
 
     const data = await res.json();
     const u = data.user;
+    const tipeLingkungan: 'RT' | 'RUKO' | 'KOS' =
+      u.rt?.tipeLingkungan === 'RUKO' ? 'RUKO' : u.rt?.tipeLingkungan === 'KOS' ? 'KOS' : 'RT';
+    const namaKawasan = u.rt?.namaKawasan || null;
     const session: UserSession = {
       id: u.id,
       phone: u.phone,
       email: u.email,
       role: u.role,
-      name: u.profile?.namaLengkap || (u.role === 'SUPERADMIN' ? 'Superadmin Platform' : 'Pengurus RT'),
+      name: u.profile?.namaLengkap || (u.role === 'SUPERADMIN' ? 'Superadmin Platform' : 'Pengurus'),
       rtId: u.rtId,
       rtNomor: u.rt?.nomor || (u.role === 'SUPERADMIN' ? '-' : '03'),
       rwNomor: u.rw?.nomor || (u.role === 'SUPERADMIN' ? '-' : '05'),
       kelurahanNama: u.kelurahan?.nama || (u.role === 'SUPERADMIN' ? 'Nasional' : 'Sukamaju'),
+      tipeLingkungan,
+      namaKawasan,
       wilayah: u.role === 'SUPERADMIN'
         ? 'Platform Owner (Nasional)'
-        : `RT ${u.rt?.nomor || '03'} / RW ${u.rw?.nomor || '05'} - ${u.kelurahan?.nama || 'Sukamaju'}`,
+        : tipeLingkungan === 'RT'
+          ? `RT ${u.rt?.nomor || '03'} / RW ${u.rw?.nomor || '05'} - ${u.kelurahan?.nama || 'Sukamaju'}`
+          : `${namaKawasan || u.rt?.nomor || 'Kawasan'} — ${u.kelurahan?.nama || ''}`,
       token: data.accessToken,
     };
 
@@ -523,5 +532,64 @@ export const api = {
 
   async renewRtPro(durationDays = 30) {
     return this.post('/addons/renew-pro', { durationDays });
+  },
+
+  // --- MODUL PARKIR KAWASAN RUKO ---
+  async getParkirTarif() {
+    return this.get('/parkir/tarif');
+  },
+
+  async updateParkirTarif(config: Record<string, any>) {
+    return this.put('/parkir/tarif', config);
+  },
+
+  async getParkirLogs(status = 'ALL') {
+    return this.get(`/parkir/logs?status=${encodeURIComponent(status)}`);
+  },
+
+  async catatParkirMasuk(data: { platNomor: string; jenisKendaraan: string; isMemberTenant?: boolean; catatan?: string }) {
+    return this.post('/parkir/masuk', data);
+  },
+
+  async catatParkirKeluar(id: string, data: { metodeBayar?: string; overrideTarif?: number } = {}) {
+    return this.post(`/parkir/keluar/${id}`, data);
+  },
+
+  async setorParkirKeKas(catatan?: string) {
+    return this.post('/parkir/setor-kas', { catatan });
+  },
+
+  // --- MODUL MANAJEMEN KAMAR KOS ---
+  async getKamarKos() {
+    return this.get('/kos/kamar');
+  },
+
+  async createKamarKos(data: Record<string, any>) {
+    return this.post('/kos/kamar', data);
+  },
+
+  async updateKamarKos(id: string, data: Record<string, any>) {
+    const token = this.getToken();
+    const res = await fetch(`${API_BASE_URL}/kos/kamar/${id}`, {
+      method: 'PATCH',
+      headers: {
+        'Content-Type': 'application/json',
+        ...(token ? { Authorization: `Bearer ${token}` } : {}),
+      },
+      body: JSON.stringify(data),
+    });
+    if (!res.ok) {
+      const err = await res.json().catch(() => ({ message: 'Gagal memperbarui kamar' }));
+      throw new Error(err.message || 'Gagal memperbarui kamar');
+    }
+    return res.json();
+  },
+
+  async bayarSewaKos(id: string, nominal?: number) {
+    return this.post(`/kos/kamar/${id}/bayar`, { nominal });
+  },
+
+  async deleteKamarKos(id: string) {
+    return this.delete(`/kos/kamar/${id}`);
   },
 };

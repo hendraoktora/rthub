@@ -16,6 +16,8 @@ import { NotificationModule } from './modules/notification/notification.module';
 import { GempaModule } from './modules/gempa/gempa.module';
 import { AddonsModule } from './modules/addons/addons.module';
 import { PaymentModule } from './modules/payment/payment.module';
+import { ParkirModule } from './modules/parkir/parkir.module';
+import { KosModule } from './modules/kos/kos.module';
 
 @Module({
   imports: [
@@ -35,6 +37,8 @@ import { PaymentModule } from './modules/payment/payment.module';
     LaporanModule,
     AddonsModule,
     PaymentModule,
+    ParkirModule,
+    KosModule,
   ],
   controllers: [AppController],
 })

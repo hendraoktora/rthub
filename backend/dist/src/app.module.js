@@ -25,6 +25,8 @@ const notification_module_1 = require("./modules/notification/notification.modul
 const gempa_module_1 = require("./modules/gempa/gempa.module");
 const addons_module_1 = require("./modules/addons/addons.module");
 const payment_module_1 = require("./modules/payment/payment.module");
+const parkir_module_1 = require("./modules/parkir/parkir.module");
+const kos_module_1 = require("./modules/kos/kos.module");
 let AppModule = class AppModule {
 };
 exports.AppModule = AppModule;
@@ -47,6 +49,8 @@ exports.AppModule = AppModule = __decorate([
             laporan_module_1.LaporanModule,
             addons_module_1.AddonsModule,
             payment_module_1.PaymentModule,
+            parkir_module_1.ParkirModule,
+            kos_module_1.KosModule,
         ],
         controllers: [app_controller_1.AppController],
     })

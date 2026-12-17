@@ -69,9 +69,26 @@ let AuthService = class AuthService {
                 throw new common_1.BadRequestException(`NIK ${cleanNik} sudah terdaftar dalam sistem. Tidak boleh menggunakan NIK yang sama.`);
             }
         }
+        const rawTipe = (dto.tipeLingkungan || 'RT').toUpperCase();
+        const tipeLingkungan = rawTipe === 'RUKO' ? client_1.TipeLingkungan.RUKO : rawTipe === 'KOS' ? client_1.TipeLingkungan.KOS : client_1.TipeLingkungan.RT;
         const namaKelurahan = dto.namaKelurahan.trim();
-        const nomorRw = dto.nomorRw.trim();
-        const nomorRt = dto.nomorRt.trim();
+        const namaKawasan = dto.namaKawasan?.trim() || null;
+        let nomorRw = (dto.nomorRw || '').trim();
+        let nomorRt = (dto.nomorRt || '').trim();
+        if (tipeLingkungan === client_1.TipeLingkungan.RT) {
+            if (!nomorRt || !nomorRw) {
+                throw new common_1.BadRequestException('Nomor RT dan Nomor RW wajib diisi untuk lingkungan RT.');
+            }
+        }
+        else {
+            if (!namaKawasan) {
+                throw new common_1.BadRequestException(tipeLingkungan === client_1.TipeLingkungan.RUKO
+                    ? 'Nama Kawasan Ruko wajib diisi.'
+                    : 'Nama Kos-kosan / Kontrakan wajib diisi.');
+            }
+            nomorRw = nomorRw || '00';
+            nomorRt = nomorRt || `${tipeLingkungan.slice(0, 3)}-${Math.floor(1000 + Math.random() * 9000)}`;
+        }
         let kelurahan = await this.prisma.kelurahan.findFirst({
             where: {
                 nama: { equals: namaKelurahan },
@@ -123,22 +140,36 @@ let AuthService = class AuthService {
             rt = await this.prisma.rT.create({
                 data: {
                     nomor: nomorRt,
+                    tipeLingkungan,
+                    namaKawasan,
                     namaJalan: dto.namaJalan?.trim() || null,
                     skDokumenUrl: dto.skDokumenUrl || null,
                     rwId: rw.id,
                 },
             });
         }
-        await this.prisma.masterTagihan.createMany({
-            data: [
-                {
-                    rtId: rt.id,
+        const defaultBilling = tipeLingkungan === client_1.TipeLingkungan.RUKO
+            ? {
+                namaTagihan: 'IPL & Keamanan Kawasan Ruko',
+                nominalPokok: 250000.0,
+                adminFee: 2500.0,
+                deskripsi: 'Iuran pengelolaan lingkungan, kebersihan, dan keamanan kawasan ruko bulanan',
+            }
+            : tipeLingkungan === client_1.TipeLingkungan.KOS
+                ? {
+                    namaTagihan: 'Sewa Kamar Kos Bulanan',
+                    nominalPokok: 1000000.0,
+                    adminFee: 2500.0,
+                    deskripsi: 'Tagihan sewa kamar bulanan dan fasilitas kos',
+                }
+                : {
                     namaTagihan: 'Iuran Kas & Kebersihan Lingkungan',
-                    nominalPokok: 50000.00,
-                    adminFee: 1500.00,
+                    nominalPokok: 50000.0,
+                    adminFee: 1500.0,
                     deskripsi: 'Iuran kas operasional RT dan pengelolaan sampah bulanan',
-                },
-            ],
+                };
+        await this.prisma.masterTagihan.createMany({
+            data: [{ rtId: rt.id, ...defaultBilling }],
             skipDuplicates: true,
         });
         const salt = await bcrypt.genSalt(10);
@@ -362,11 +393,15 @@ let AuthService = class AuthService {
             id: rt.id,
             nomorRt: rt.nomor,
             nomorRw: rt.rw.nomor,
+            tipeLingkungan: rt.tipeLingkungan,
+            namaKawasan: rt.namaKawasan,
             namaKelurahan: rt.rw.kelurahan.nama,
             kecamatan: rt.rw.kelurahan.kecamatan,
             kota: rt.rw.kelurahan.kota,
             namaJalan: rt.namaJalan,
-            label: `RT ${rt.nomor} / RW ${rt.rw.nomor} - Kel. ${rt.rw.kelurahan.nama} (${rt.rw.kelurahan.kota ?? ''})`,
+            label: rt.tipeLingkungan === 'RT'
+                ? `RT ${rt.nomor} / RW ${rt.rw.nomor} - Kel. ${rt.rw.kelurahan.nama} (${rt.rw.kelurahan.kota ?? ''})`
+                : `[${rt.tipeLingkungan}] ${rt.namaKawasan || rt.nomor} - ${rt.rw.kelurahan.nama} (${rt.rw.kelurahan.kota ?? ''})`,
         }));
     }
     async checkNikAvailable(nik, excludeUserId) {

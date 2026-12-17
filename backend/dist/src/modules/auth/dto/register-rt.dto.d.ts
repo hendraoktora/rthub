@@ -4,8 +4,10 @@ export declare class RegisterRtDto {
     phone: string;
     email?: string;
     password: string;
-    nomorRt: string;
-    nomorRw: string;
+    tipeLingkungan?: 'RT' | 'RUKO' | 'KOS';
+    namaKawasan?: string;
+    nomorRt?: string;
+    nomorRw?: string;
     namaKelurahan: string;
     kecamatan?: string;
     kota?: string;

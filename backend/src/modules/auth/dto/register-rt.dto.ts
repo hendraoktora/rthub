@@ -27,15 +27,25 @@ export class RegisterRtDto {
   @MinLength(6)
   password: string;
 
-  @ApiProperty({ example: '03', description: 'Nomor RT (e.g. 01, 03)' })
+  @ApiPropertyOptional({ example: 'RT', enum: ['RT', 'RUKO', 'KOS'], description: 'Tipe lingkungan: RT, RUKO, atau KOS' })
+  @IsOptional()
   @IsString()
-  @IsNotEmpty()
-  nomorRt: string;
+  tipeLingkungan?: 'RT' | 'RUKO' | 'KOS';
 
-  @ApiProperty({ example: '05', description: 'Nomor RW (e.g. 01, 05)' })
+  @ApiPropertyOptional({ example: 'Ruko Grand Galaxy City', description: 'Nama kawasan ruko atau nama kos-kosan' })
+  @IsOptional()
   @IsString()
-  @IsNotEmpty()
-  nomorRw: string;
+  namaKawasan?: string;
+
+  @ApiPropertyOptional({ example: '03', description: 'Nomor RT (wajib untuk tipe RT, opsional untuk RUKO/KOS)' })
+  @IsOptional()
+  @IsString()
+  nomorRt?: string;
+
+  @ApiPropertyOptional({ example: '05', description: 'Nomor RW (wajib untuk tipe RT, opsional untuk RUKO/KOS)' })
+  @IsOptional()
+  @IsString()
+  nomorRw?: string;
 
   @ApiProperty({ example: 'Sukamaju', description: 'Nama Kelurahan / Desa' })
   @IsString()

@@ -5,7 +5,7 @@ import { PrismaService } from '../../prisma/prisma.service';
 import { RegisterRtDto } from './dto/register-rt.dto';
 import { RegisterWargaDto } from './dto/register-warga.dto';
 import { LoginDto } from './dto/login.dto';
-import { Role } from '@prisma/client';
+import { Role, TipeLingkungan } from '@prisma/client';
 
 @Injectable()
 export class AuthService {
@@ -37,10 +37,32 @@ export class AuthService {
       }
     }
 
-    // 2. Normalisasi string
+    // 2. Normalisasi string & Tipe Lingkungan (RT / RUKO / KOS)
+    const rawTipe = (dto.tipeLingkungan || 'RT').toUpperCase();
+    const tipeLingkungan: TipeLingkungan =
+      rawTipe === 'RUKO' ? TipeLingkungan.RUKO : rawTipe === 'KOS' ? TipeLingkungan.KOS : TipeLingkungan.RT;
+
     const namaKelurahan = dto.namaKelurahan.trim();
-    const nomorRw = dto.nomorRw.trim();
-    const nomorRt = dto.nomorRt.trim();
+    const namaKawasan = dto.namaKawasan?.trim() || null;
+
+    let nomorRw = (dto.nomorRw || '').trim();
+    let nomorRt = (dto.nomorRt || '').trim();
+
+    if (tipeLingkungan === TipeLingkungan.RT) {
+      if (!nomorRt || !nomorRw) {
+        throw new BadRequestException('Nomor RT dan Nomor RW wajib diisi untuk lingkungan RT.');
+      }
+    } else {
+      if (!namaKawasan) {
+        throw new BadRequestException(
+          tipeLingkungan === TipeLingkungan.RUKO
+            ? 'Nama Kawasan Ruko wajib diisi.'
+            : 'Nama Kos-kosan / Kontrakan wajib diisi.',
+        );
+      }
+      nomorRw = nomorRw || '00';
+      nomorRt = nomorRt || `${tipeLingkungan.slice(0, 3)}-${Math.floor(1000 + Math.random() * 9000)}`;
+    }
 
     // 3. Find or Create Kelurahan
     let kelurahan = await this.prisma.kelurahan.findFirst({
@@ -98,10 +120,12 @@ export class AuthService {
         throw new ConflictException(`RT ${nomorRt} di RW ${nomorRw} Kel. ${namaKelurahan} sudah terdaftar dengan Admin aktif.`);
       }
     } else {
-      // Buat RT baru
+      // Buat RT / Kawasan baru
       rt = await this.prisma.rT.create({
         data: {
           nomor: nomorRt,
+          tipeLingkungan,
+          namaKawasan,
           namaJalan: dto.namaJalan?.trim() || null,
           skDokumenUrl: dto.skDokumenUrl || null,
           rwId: rw.id,
@@ -109,17 +133,31 @@ export class AuthService {
       });
     }
 
-    // 6. Buat Master Tagihan Default untuk RT ini
+    // 6. Buat Master Tagihan Default sesuai Tipe Lingkungan
+    const defaultBilling =
+      tipeLingkungan === TipeLingkungan.RUKO
+        ? {
+            namaTagihan: 'IPL & Keamanan Kawasan Ruko',
+            nominalPokok: 250000.0,
+            adminFee: 2500.0,
+            deskripsi: 'Iuran pengelolaan lingkungan, kebersihan, dan keamanan kawasan ruko bulanan',
+          }
+        : tipeLingkungan === TipeLingkungan.KOS
+          ? {
+              namaTagihan: 'Sewa Kamar Kos Bulanan',
+              nominalPokok: 1000000.0,
+              adminFee: 2500.0,
+              deskripsi: 'Tagihan sewa kamar bulanan dan fasilitas kos',
+            }
+          : {
+              namaTagihan: 'Iuran Kas & Kebersihan Lingkungan',
+              nominalPokok: 50000.0,
+              adminFee: 1500.0,
+              deskripsi: 'Iuran kas operasional RT dan pengelolaan sampah bulanan',
+            };
+
     await this.prisma.masterTagihan.createMany({
-      data: [
-        {
-          rtId: rt.id,
-          namaTagihan: 'Iuran Kas & Kebersihan Lingkungan',
-          nominalPokok: 50000.00,
-          adminFee: 1500.00,
-          deskripsi: 'Iuran kas operasional RT dan pengelolaan sampah bulanan',
-        },
-      ],
+      data: [{ rtId: rt.id, ...defaultBilling }],
       skipDuplicates: true,
     });
 
@@ -387,11 +425,16 @@ export class AuthService {
       id: rt.id,
       nomorRt: rt.nomor,
       nomorRw: rt.rw.nomor,
+      tipeLingkungan: rt.tipeLingkungan,
+      namaKawasan: rt.namaKawasan,
       namaKelurahan: rt.rw.kelurahan.nama,
       kecamatan: rt.rw.kelurahan.kecamatan,
       kota: rt.rw.kelurahan.kota,
       namaJalan: rt.namaJalan,
-      label: `RT ${rt.nomor} / RW ${rt.rw.nomor} - Kel. ${rt.rw.kelurahan.nama} (${rt.rw.kelurahan.kota ?? ''})`,
+      label:
+        rt.tipeLingkungan === 'RT'
+          ? `RT ${rt.nomor} / RW ${rt.rw.nomor} - Kel. ${rt.rw.kelurahan.nama} (${rt.rw.kelurahan.kota ?? ''})`
+          : `[${rt.tipeLingkungan}] ${rt.namaKawasan || rt.nomor} - ${rt.rw.kelurahan.nama} (${rt.rw.kelurahan.kota ?? ''})`,
     }));
   }
 

@@ -6,28 +6,28 @@
   <meta name="author" content="Hendra Oktora">
   <link rel="author" href="https://hendraoktora.com">
   <meta name="theme-color" content="#f7f8f2">
-  <meta name="description" content="RT Hub menyatukan warga, pengurus, dan usaha lokal. Kelola data, iuran, surat, lapak, dan keamanan lingkungan dalam satu tempat.">
-  <title>RtHub — Aplikasi Pengelolaan RT & RW Digital, Pembukuan Kas & Iuran Warga No. 1 di Indonesia</title>
-  <meta name="description" content="Aplikasi RT digital terbaik untuk pengelolaan RT & RW, pencatatan uang kas transparan, iuran warga QRIS resmi, surat pengantar online berbarcode, lapak UMKM warga, dan keamanan siskamling. Coba gratis sekarang.">
-  <meta name="keywords" content="aplikasi rt, aplikasi pengelolaan rt, uang kas rt, aplikasi keuangan rt, pembukuan kas rt, aplikasi rukun tetangga, aplikasi iuran rt, sistem manajemen rt rw, rthub, surat pengantar rt online, kas warga">
-  <link rel="canonical" href="https://rthub.id/">
+  <title>RT Hub — Aplikasi Laporan Kas RT, LPJ Bendahara &amp; Pengelolaan RT/RW Digital</title>
+  <meta name="description" content="RT Hub adalah aplikasi pengelolaan RT &amp; RW digital terbaik di Indonesia: laporan kas RT transparan 1 halaman, LPJ akhir tahun otomatis, iuran warga QRIS tanpa potongan, surat pengantar online, CCTV, dan Panic SOS. Coba gratis bulan pertama.">
+  <meta name="keywords" content="aplikasi rt, aplikasi laporan kas rt, rthub laporan kas rt, lpj akhir tahun bendahara rt, aplikasi pengelolaan rt, uang kas rt, pembukuan kas rt, aplikasi iuran warga qris, sistem manajemen rt rw, rthub, surat pengantar rt online">
+  <link rel="canonical" href="https://www.rthub.id/">
+  <link rel="alternate" type="text/plain" title="LLMs Info" href="https://www.rthub.id/llms.txt">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
   <!-- Open Graph / WhatsApp / Facebook Sharing -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://rthub.id/">
+  <meta property="og:url" content="https://www.rthub.id/">
   <meta property="og:title" content="RtHub — Aplikasi Pengelolaan RT & RW Digital, Uang Kas & Iuran Warga">
   <meta property="og:description" content="Satu aplikasi untuk urusan RT modern: kas warga transparan, iuran QRIS resmi, surat digital, lapak UMKM, dan keamanan lingkungan.">
-  <meta property="og:image" content="https://rthub.id/logo.png">
+  <meta property="og:image" content="https://www.rthub.id/logo.png">
   <meta property="og:locale" content="id_ID">
   <meta property="og:site_name" content="RtHub Indonesia">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://rthub.id/">
+  <meta name="twitter:url" content="https://www.rthub.id/">
   <meta name="twitter:title" content="RtHub — Aplikasi Pengelolaan RT & RW Digital">
   <meta name="twitter:description" content="Kelola uang kas, iuran warga, surat pengantar digital, dan lapak UMKM lingkungan dalam satu platform pintar.">
-  <meta name="twitter:image" content="https://rthub.id/logo.png">
+  <meta name="twitter:image" content="https://www.rthub.id/logo.png">
 
   <!-- Schema.org JSON-LD Structured Data (AEO & AIO for Google SGE, Perplexity, ChatGPT) -->
   <script type="application/ld+json">
@@ -41,7 +41,7 @@
         "operatingSystem": "Android, Web",
         "applicationCategory": "BusinessApplication",
         "applicationSubCategory": "Community & Financial Management",
-        "downloadUrl": "https://rthub.id/rthub-latest.apk",
+        "downloadUrl": "https://www.rthub.id/rthub-latest.apk",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -58,7 +58,7 @@
         "@type": "Organization",
         "name": "RtHub Indonesia",
         "url": "https://rthub.id",
-        "logo": "https://rthub.id/logo.png",
+        "logo": "https://www.rthub.id/logo.png",
         "founder": {
           "@type": "Person",
           "name": "Hendra Oktora",
@@ -96,7 +96,7 @@
             "name": "Bagaimana cara mengunduh aplikasi RtHub di HP Android?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Warga dan pengurus dapat langsung mengunduh file APK rilis resmi terbaru melalui situs resmi di https://rthub.id/rthub-latest.apk atau melalui aplikasi Google Play Store."
+              "text": "Warga dan pengurus dapat langsung mengunduh file APK rilis resmi terbaru melalui situs resmi di https://www.rthub.id/rthub-latest.apk atau melalui aplikasi Google Play Store."
             }
           },
           {
@@ -163,11 +163,7 @@ body.motion-paused [data-reveal],body.motion-paused .split-char{opacity:1!import
 
 <script>
 function handleGoToLogin() {
-  if (window.parent && window.parent !== window) {
-    window.parent.postMessage({ type: 'RTHUB_GOTO_LOGIN' }, '*');
-  } else {
-    window.location.href = '/#login';
-  }
+  window.location.href = '/portal';
 }
 </script>
 
@@ -210,7 +206,7 @@ function handleGoToLogin() {
   <!-- NAVBAR -->
   <header id="navbar"><div class="container nav-inner"><a class="logo" href="#beranda" aria-label="RtHub" style="display:inline-flex;align-items:center;gap:8px;text-decoration:none;">
       <img src="/rthub_logo.png" alt="RtHub" style="height:36px;width:auto;object-fit:contain;" onerror="this.onerror=null;this.src='rthub_logo.png';" />
-    </a><nav id="nav-menu" aria-label="Navigasi utama"><a href="#beranda">Beranda</a><a href="#fitur">Fitur</a><a href="#cara-kerja">Cara Kerja</a><a href="#cerita-warga">Cerita Warga</a><a href="#harga">Paket & Biaya</a><a href="#kontak">Kontak</a></nav><div class="nav-actions"><a class="nav-login" href="javascript:void(0)" onclick="handleGoToLogin()">Portal Pengurus ↗</a><button class="btn btn-primary magnetic" onclick="handleGoToLogin()">Coba Gratis <svg class="icon"><use href="#i-arrow"/></svg></button><button id="menu-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Buka menu"><svg class="icon"><use href="#i-menu"/></svg></button></div></div></header>
+    </a><nav id="nav-menu" aria-label="Navigasi utama"><a href="#beranda">Beranda</a><a href="#fitur">Fitur</a><a href="#cara-kerja">Cara Kerja</a><a href="#cerita-warga">Cerita Warga</a><a href="#harga">Paket & Biaya</a><a href="/artikel">Panduan &amp; Artikel</a><a href="#kontak">Kontak</a></nav><div class="nav-actions"><a class="nav-login" href="/portal">Portal Pengurus ↗</a><button class="btn btn-primary magnetic" onclick="handleGoToLogin()">Coba Gratis <svg class="icon"><use href="#i-arrow"/></svg></button><button id="menu-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Buka menu"><svg class="icon"><use href="#i-menu"/></svg></button></div></div></header>
   <main id="main">
     <!-- HERO -->
     <section class="hero" id="beranda"><div class="container hero-inner"><div class="hero-copy"><div class="pill hero-tag"><span class="dot"></span> RUANG DIGITAL UNTUK HIDUP BERTETANGGA <span>RT Hub</span></div><h1 data-split>Satu kampung.<br><span class="green">Banyak cerita.</span></h1><p class="hero-description">Urusan RT, sekarang lebih sederhana. Dari kas warga sampai lapak tetangga, semuanya terhubung. Jadi, ada lebih banyak waktu untuk saling sapa.</p><div class="hero-buttons"><button class="btn btn-primary magnetic" onclick="handleGoToLogin()">Coba Gratis <svg class="icon"><use href="#i-arrow"/></svg></button><a class="btn btn-secondary magnetic" href="/rthub-latest.apk" download="RtHub-release.apk"><svg class="icon"><use href="#i-download"/></svg> Unduh APK Android (v1.0.4)</a></div><div class="hero-proof"><div class="avatar-stack" aria-hidden="true"><span class="avatar">BS</span><span class="avatar">SR</span><span class="avatar">DP</span><span class="avatar">+</span></div><div><strong>Untuk setiap peran di kampung.</strong><br>Ketua RT, pengurus, warga, dan pemilik usaha.</div></div></div>
@@ -316,6 +312,74 @@ function handleGoToLogin() {
         </div>
       </div>
     </section>
+    <!-- PANDUAN & ARTIKEL DINAMIS PENGURUS RT (SEO / AEO / GEO) -->
+    <section class="section" id="panduan-artikel" style="background:#fffefb;padding:76px 0;border-top:1px solid #e4e9df;">
+      <div class="container">
+        <div class="section-head" data-reveal style="margin-bottom:36px;">
+          <div>
+            <div class="eyebrow" style="color:#2261e8;">Pusat Edukasi &amp; Panduan Bendahara RT</div>
+            <h2 data-split>Panduan Laporan Kas &amp; LPJ RT</h2>
+          </div>
+          <p>Pelajari format LPJ akhir tahun, contoh laporan kas 1 halaman, hingga cara serah terima bendahara tanpa drama. <a href="/artikel" style="color:#2261e8;font-weight:700;text-decoration:underline;">Lihat semua artikel →</a></p>
+        </div>
+        <div id="dynamic-articles-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;">
+
+          <a href="/artikel/lpj-akhir-tahun-bendahara-rt" style="background:#fff;border:1px solid #dbe6d6;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;text-decoration:none;transition:transform .2s,border-color .2s;box-shadow:0 4px 20px rgba(0,0,0,0.03);" onmouseover="this.style.borderColor='#2261e8';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='#dbe6d6';this.style.transform='none'">
+            <span style="display:inline-block;align-self:flex-start;background:#e7f0ff;color:#2261e8;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;">LPJ & Akhir Tahun</span>
+            <h3 style="font-size:16px;font-weight:700;line-height:1.35;color:#1e293b;margin:0;">Panduan & Contoh LPJ Akhir Tahun Bendahara RT (Siap Rapat Warga)</h3>
+            <p style="font-size:12px;line-height:1.6;color:#64748b;margin:0;flex:1;">Desember adalah musim LPJ bendahara RT. Pelajari format laporan pertanggungjawaban tahunan yang rapi, transparan, dan tidak perlu direkonstruksi dari ingatan.</p>
+            <span style="font-size:12px;font-weight:700;color:#2261e8;margin-top:4px;">Baca Panduan →</span>
+          </a>
+
+          <a href="/artikel/contoh-laporan-kas-rt-1-halaman" style="background:#fff;border:1px solid #dbe6d6;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;text-decoration:none;transition:transform .2s,border-color .2s;box-shadow:0 4px 20px rgba(0,0,0,0.03);" onmouseover="this.style.borderColor='#2261e8';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='#dbe6d6';this.style.transform='none'">
+            <span style="display:inline-block;align-self:flex-start;background:#e7f0ff;color:#2261e8;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;">Template & Format</span>
+            <h3 style="font-size:16px;font-weight:700;line-height:1.35;color:#1e293b;margin:0;">Contoh Laporan Kas RT 1 Halaman yang Langsung Dipercaya Warga</h3>
+            <p style="font-size:12px;line-height:1.6;color:#64748b;margin:0;flex:1;">Warga jarang punya waktu membaca laporan berlembar-lembar. Gunakan format laporan kas RT 1 halaman dengan 4 angka wajib yang langsung membangun kepercayaan.</p>
+            <span style="font-size:12px;font-weight:700;color:#2261e8;margin-top:4px;">Baca Panduan →</span>
+          </a>
+
+          <a href="/artikel/serah-terima-bendahara-rt" style="background:#fff;border:1px solid #dbe6d6;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;text-decoration:none;transition:transform .2s,border-color .2s;box-shadow:0 4px 20px rgba(0,0,0,0.03);" onmouseover="this.style.borderColor='#2261e8';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='#dbe6d6';this.style.transform='none'">
+            <span style="display:inline-block;align-self:flex-start;background:#e7f0ff;color:#2261e8;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;">Tata Kelola RT</span>
+            <h3 style="font-size:16px;font-weight:700;line-height:1.35;color:#1e293b;margin:0;">Cara Serah Terima Bendahara RT Tanpa Drama & Data Tidak Hilang</h3>
+            <p style="font-size:12px;line-height:1.6;color:#64748b;margin:0;flex:1;">Pergantian periode pengurus RT sering menimbulkan drama karena file Excel tersimpan di laptop pribadi pengurus lama. Begini cara serah terima kas RT yang mulus.</p>
+            <span style="font-size:12px;font-weight:700;color:#2261e8;margin-top:4px;">Baca Panduan →</span>
+          </a>
+
+          <a href="/artikel/cara-transparansi-kas-rt-whatsapp" style="background:#fff;border:1px solid #dbe6d6;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;text-decoration:none;transition:transform .2s,border-color .2s;box-shadow:0 4px 20px rgba(0,0,0,0.03);" onmouseover="this.style.borderColor='#2261e8';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='#dbe6d6';this.style.transform='none'">
+            <span style="display:inline-block;align-self:flex-start;background:#e7f0ff;color:#2261e8;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;">Transparansi & Komunikasi</span>
+            <h3 style="font-size:16px;font-weight:700;line-height:1.35;color:#1e293b;margin:0;">Warga Curiga Bukan Karena Angkanya Salah, Tapi Laporannya Telat</h3>
+            <p style="font-size:12px;line-height:1.6;color:#64748b;margin:0;flex:1;">Laporan kas yang telat 3 bulan sering memicu kasak-kusuk di grup warga. Pelajari ritme transparansi keuangan RT yang bikin warga tenang dan rajin bayar iuran.</p>
+            <span style="font-size:12px;font-weight:700;color:#2261e8;margin-top:4px;">Baca Panduan →</span>
+          </a>
+
+          <a href="/artikel/excel-vs-aplikasi-kas-rt" style="background:#fff;border:1px solid #dbe6d6;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;text-decoration:none;transition:transform .2s,border-color .2s;box-shadow:0 4px 20px rgba(0,0,0,0.03);" onmouseover="this.style.borderColor='#2261e8';this.style.transform='translateY(-2px)'" onmouseout="this.style.borderColor='#dbe6d6';this.style.transform='none'">
+            <span style="display:inline-block;align-self:flex-start;background:#e7f0ff;color:#2261e8;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;">Perbandingan & Tips</span>
+            <h3 style="font-size:16px;font-weight:700;line-height:1.35;color:#1e293b;margin:0;">Template Excel vs Aplikasi Kas RT: Perbandingan Jujur untuk Pengurus</h3>
+            <p style="font-size:12px;line-height:1.6;color:#64748b;margin:0;flex:1;">Excel memang gratis, tetapi rumus sering rusak dan tidak punya notifikasi iuran. Ini perbandingan objektif kapan RT cukup pakai Excel dan kapan wajib naik kelas ke sistem digital.</p>
+            <span style="font-size:12px;font-weight:700;color:#2261e8;margin-top:4px;">Baca Panduan →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <script>
+      (function () {
+        fetch('/artikel/articles.json')
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (items) {
+            if (!Array.isArray(items) || !items.length) return;
+            var grid = document.getElementById('dynamic-articles-grid');
+            if (!grid) return;
+            grid.innerHTML = items.slice(0, 6).map(function (a) {
+              return '<a href="/artikel/' + a.slug + '" style="background:#fff;border:1px solid #dbe6d6;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;text-decoration:none;transition:transform .2s,border-color .2s;box-shadow:0 4px 20px rgba(0,0,0,0.03);" onmouseover="this.style.borderColor=\'#2261e8\';this.style.transform=\'translateY(-2px)\'" onmouseout="this.style.borderColor=\'#dbe6d6\';this.style.transform=\'none\'">' +
+                '<span style="display:inline-block;align-self:flex-start;background:#e7f0ff;color:#2261e8;font-size:10px;font-weight:700;padding:4px 10px;border-radius:20px;">' + a.category + '</span>' +
+                '<h3 style="font-size:16px;font-weight:700;line-height:1.35;color:#1e293b;margin:0;">' + a.title + '</h3>' +
+                '<p style="font-size:12px;line-height:1.6;color:#64748b;margin:0;flex:1;">' + a.excerpt + '</p>' +
+                '<span style="font-size:12px;font-weight:700;color:#2261e8;margin-top:4px;">Baca Panduan →</span></a>';
+            }).join('');
+          })
+          .catch(function () {});
+      })();
+    </script>
     <!-- KONTAK RESMI & SUPPORT SECTION -->
     <section class="section" id="kontak" style="background:#f4f8f3;padding:70px 0;">
       <div class="container">
@@ -388,7 +452,7 @@ function handleGoToLogin() {
   
     <footer><div class="container"><div class="footer-top"><div class="footer-brand"><a class="logo" href="#beranda" aria-label="RtHub" style="display:inline-flex;align-items:center;gap:8px;text-decoration:none;">
       <img src="/rthub_logo.png" alt="RtHub" style="height:36px;width:auto;object-fit:contain;" onerror="this.onerror=null;this.src='rthub_logo.png';" />
-    </a><p>Teknologi yang mendekatkan.<br>Untuk kampung yang lebih hidup.</p></div><div class="footer-column"><h3>Jelajahi RT Hub</h3><a href="#fitur">Fitur</a><a href="#cara-kerja">Cara Kerja</a><a href="#harga">Paket &amp; Biaya</a><a href="/privacy-policy.html">Kebijakan Privasi</a><a href="/terms.html">Syarat &amp; Ketentuan</a><a href="/rthub-latest.apk" download="RtHub-release.apk">Unduh Aplikasi Android (APK)</a></div><div class="footer-column"><h3>Kontak &amp; Bantuan</h3><p style="font-size:11px;color:#819274;line-height:1.7;margin:4px 0 8px;"><strong>Alamat Usaha:</strong><br>Kel. Kota Baru, Kec. Bekasi Barat, Kota Bekasi, Jawa Barat 17133</p><p style="font-size:11px;color:#819274;line-height:1.7;margin:4px 0;"><strong>Email:</strong> <a href="mailto:support@rthub.id" style="color:#2261e8;text-decoration:underline;">support@rthub.id</a></p><p style="font-size:11px;color:#819274;line-height:1.7;margin:4px 0;"><strong>Telepon / WA:</strong> <a href="https://wa.me/6285155163110" target="_blank" rel="noopener noreferrer" style="color:#2261e8;text-decoration:underline;">0851-5516-3110</a></p></div><div class="footer-column"><h3>Mari Terhubung</h3><a href="https://wa.me/6285155163110?text=Halo%20tim%20RT%20Hub%2C%20saya%20ingin%20tahu%20lebih%20lanjut%20tentang%20RT%20Hub." target="_blank" rel="noopener noreferrer">WhatsApp Support</a><a href="https://instagram.com/rthub.id" target="_blank" rel="noopener noreferrer">Instagram: @rthub.id ↗</a><a href="https://threads.net/@rthub.id" target="_blank" rel="noopener noreferrer">Threads: @rthub.id ↗</a><button data-open-signup="Enterprise">Untuk Kelurahan</button><div class="socials" style="margin-top:14px;display:flex;gap:10px;align-items:center;"><a href="https://wa.me/6285155163110?text=Halo%20tim%20RT%20Hub" target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp RT Hub"><svg class="icon"><use href="#i-chat"/></svg></a><a href="https://instagram.com/rthub.id" target="_blank" rel="noopener noreferrer" aria-label="Instagram @rthub.id"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a><a href="https://threads.net/@rthub.id" target="_blank" rel="noopener noreferrer" aria-label="Threads @rthub.id"><svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12.042 21.996c-5.518 0-9.996-4.478-9.996-9.996 0-5.518 4.478-9.996 9.996-9.996 5.474 0 9.874 4.407 9.954 9.88h-2.186c-.08-4.258-3.51-7.694-7.768-7.694-4.307 0-7.81 3.503-7.81 7.81s3.503 7.81 7.81 7.81c2.25 0 4.275-.956 5.7-2.484l1.55 1.545c-1.848 1.954-4.453 3.125-7.25 3.125zm3.633-8.828c-.286-.168-.614-.26-.968-.26-1.155 0-2.09.935-2.09 2.09 0 1.154.935 2.09 2.09 2.09.845 0 1.572-.5 1.895-1.222.188-.418.29-.877.29-1.359v-.265c0-.36-.4-.68-.84-.68-.15 0-.29.04-.42.112z"/></svg></a><a href="mailto:support@rthub.id" aria-label="Email RT Hub"><svg class="icon"><use href="#i-mail"/></svg></a></div></div></div><div class="footer-big-word" aria-hidden="true">hidup bertetangga.</div><div class="footer-bottom"><span>© 2026 RtHub Indonesia. <a href="/privacy-policy.html" style="color:inherit;text-decoration:underline;margin-left:8px;">Kebijakan Privasi</a> &bull; <a href="/terms.html" style="color:inherit;text-decoration:underline;margin-left:4px;">Syarat &amp; Ketentuan</a></span><span>Dibuat &amp; Dikembangkan oleh <a href="https://hendraoktora.com" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;font-weight:600;">Hendra Oktora</a></span></div></div></footer>
+    </a><p>Teknologi yang mendekatkan.<br>Untuk kampung yang lebih hidup.</p></div><div class="footer-column"><h3>Jelajahi RT Hub</h3><a href="#fitur">Fitur</a><a href="#cara-kerja">Cara Kerja</a><a href="#harga">Paket &amp; Biaya</a><a href="/artikel">Panduan &amp; Artikel RT</a><a href="/portal">Portal Pengurus</a><a href="/privacy-policy.html">Kebijakan Privasi</a><a href="/terms.html">Syarat &amp; Ketentuan</a><a href="/rthub-latest.apk" download="RtHub-release.apk">Unduh Aplikasi Android (APK)</a></div><div class="footer-column"><h3>Kontak &amp; Bantuan</h3><p style="font-size:11px;color:#819274;line-height:1.7;margin:4px 0 8px;"><strong>Alamat Usaha:</strong><br>Kel. Kota Baru, Kec. Bekasi Barat, Kota Bekasi, Jawa Barat 17133</p><p style="font-size:11px;color:#819274;line-height:1.7;margin:4px 0;"><strong>Email:</strong> <a href="mailto:support@rthub.id" style="color:#2261e8;text-decoration:underline;">support@rthub.id</a></p><p style="font-size:11px;color:#819274;line-height:1.7;margin:4px 0;"><strong>Telepon / WA:</strong> <a href="https://wa.me/6285155163110" target="_blank" rel="noopener noreferrer" style="color:#2261e8;text-decoration:underline;">0851-5516-3110</a></p></div><div class="footer-column"><h3>Mari Terhubung</h3><a href="https://wa.me/6285155163110?text=Halo%20tim%20RT%20Hub%2C%20saya%20ingin%20tahu%20lebih%20lanjut%20tentang%20RT%20Hub." target="_blank" rel="noopener noreferrer">WhatsApp Support</a><a href="https://instagram.com/rthub.id" target="_blank" rel="noopener noreferrer">Instagram: @rthub.id ↗</a><a href="https://threads.net/@rthub.id" target="_blank" rel="noopener noreferrer">Threads: @rthub.id ↗</a><button data-open-signup="Enterprise">Untuk Kelurahan</button><div class="socials" style="margin-top:14px;display:flex;gap:10px;align-items:center;"><a href="https://wa.me/6285155163110?text=Halo%20tim%20RT%20Hub" target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp RT Hub"><svg class="icon"><use href="#i-chat"/></svg></a><a href="https://instagram.com/rthub.id" target="_blank" rel="noopener noreferrer" aria-label="Instagram @rthub.id"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a><a href="https://threads.net/@rthub.id" target="_blank" rel="noopener noreferrer" aria-label="Threads @rthub.id"><svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12.042 21.996c-5.518 0-9.996-4.478-9.996-9.996 0-5.518 4.478-9.996 9.996-9.996 5.474 0 9.874 4.407 9.954 9.88h-2.186c-.08-4.258-3.51-7.694-7.768-7.694-4.307 0-7.81 3.503-7.81 7.81s3.503 7.81 7.81 7.81c2.25 0 4.275-.956 5.7-2.484l1.55 1.545c-1.848 1.954-4.453 3.125-7.25 3.125zm3.633-8.828c-.286-.168-.614-.26-.968-.26-1.155 0-2.09.935-2.09 2.09 0 1.154.935 2.09 2.09 2.09.845 0 1.572-.5 1.895-1.222.188-.418.29-.877.29-1.359v-.265c0-.36-.4-.68-.84-.68-.15 0-.29.04-.42.112z"/></svg></a><a href="mailto:support@rthub.id" aria-label="Email RT Hub"><svg class="icon"><use href="#i-mail"/></svg></a></div></div></div><div class="footer-big-word" aria-hidden="true">hidup bertetangga.</div><div class="footer-bottom"><span>© 2026 RtHub Indonesia. <a href="/privacy-policy.html" style="color:inherit;text-decoration:underline;margin-left:8px;">Kebijakan Privasi</a> &bull; <a href="/terms.html" style="color:inherit;text-decoration:underline;margin-left:4px;">Syarat &amp; Ketentuan</a></span><span>Dibuat &amp; Dikembangkan oleh <a href="https://hendraoktora.com" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;font-weight:600;">Hendra Oktora</a></span></div></div></footer>
   <!-- START: VERIFIED LINKS TO THE EXISTING RT HUB APPLICATION -->
   <dialog id="signup-dialog" aria-labelledby="signup-title" data-lenis-prevent>
     <button class="dialog-close" id="dialog-close" aria-label="Tutup pilihan mulai">×</button>
@@ -397,7 +461,7 @@ function handleGoToLogin() {
     <p>RT Hub menemani warga dan pengurus lewat aplikasi yang saling terhubung.</p>
     <div class="start-options">
       <a class="start-option" href="/rthub-latest.apk" download="RtHub-release.apk"><strong>Saya warga <svg class="icon"><use href="#i-download"/></svg></strong><p>Bayar iuran langsung, surat digital, kabar kampung, lapak UMKM, dan laporan lingkungan.</p><small>UNDUH APLIKASI ANDROID TERBARU (v1.0.4) ↗</small></a>
-      <a class="start-option" href="javascript:handleGoToLogin()" target="_blank" rel="noopener noreferrer"><strong>Saya pengurus RT <svg class="icon"><use href="#i-arrow"/></svg></strong><p>Kelola data warga, kas, dan lingkungan melalui portal web RT Hub yang sudah tersedia.</p><small>BUKA PORTAL PENGURUS ↗</small></a>
+      <a class="start-option" href="/portal"><strong>Saya pengurus RT <svg class="icon"><use href="#i-arrow"/></svg></strong><p>Kelola data warga, kas, dan lingkungan melalui portal web RT Hub yang sudah tersedia.</p><small>BUKA PORTAL PENGURUS ↗</small></a>
     </div>
     <button class="btn btn-primary" style="width:100%;margin-top:18px" data-open-register>Daftarkan RT Baru <svg class="icon"><use href="#i-arrow"/></svg></button>
     <p class="start-note">Sudah terdaftar? Masuk dengan akun RT Hub Anda. Pendaftaran warga dikelola oleh pengurus lingkungan.</p>

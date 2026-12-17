@@ -19,14 +19,12 @@ import { LapakWarga } from './pages/LapakWarga';
 import { AgendaManagement } from './pages/AgendaManagement';
 import { BeritaManagement } from './pages/BeritaManagement';
 import { Login } from './pages/Login';
-import { LandingPage } from './pages/LandingPage';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { api, UserSession } from './services/api';
 
 export default function App() {
   const [user, setUser] = useState<UserSession | null>(null);
   const [activeTab, setActiveTab] = useState('dashboard');
-  const [publicView, setPublicView] = useState<'landing' | 'login'>('landing');
 
   useEffect(() => {
     const savedUser = api.getUser();
@@ -44,22 +42,15 @@ export default function App() {
   const handleLogout = () => {
     api.clearSession();
     setUser(null);
-    setPublicView('landing');
   };
 
   if (!user) {
-    if (publicView === 'landing') {
-      return (
-        <ErrorBoundary>
-          <LandingPage onGoToLogin={() => setPublicView('login')} />
-        </ErrorBoundary>
-      );
-    }
-
     return (
       <ErrorBoundary>
         <Login
-          onBack={() => setPublicView('landing')}
+          onBack={() => {
+            window.location.href = '/';
+          }}
           onLogin={(loggedUser) => {
             setUser(loggedUser);
             if (loggedUser.role === 'SUPERADMIN') setActiveTab('superadmin_overview');

@@ -1,15 +1,23 @@
-# Robots.txt for RtHub Indonesia (https://rthub.id)
+# Robots.txt for RT Hub Indonesia (https://www.rthub.id)
 User-agent: *
 Allow: /
-Allow: /landing.html
+Allow: /artikel
+Allow: /artikel/
 Allow: /privacy-policy.html
 Allow: /terms.html
+Allow: /llms.txt
 Allow: /rthub-latest.apk
 Disallow: /api/
+Disallow: /portal
+Disallow: /portal/
+Disallow: /login
 Disallow: /brain/
 
-# Allow AI Search & Discovery Crawlers (AEO / AIO)
+# Explicitly Allow Search Engines & AI Discovery Crawlers (SEO / AEO / AIO / GEO)
 User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
 Allow: /
 
 User-agent: Bingbot
@@ -18,10 +26,22 @@ Allow: /
 User-agent: GPTBot
 Allow: /
 
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
 User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
 Allow: /
 
 User-agent: Applebot
 Allow: /
 
-Sitemap: https://rthub.id/sitemap.xml
+Sitemap: https://www.rthub.id/sitemap.xml

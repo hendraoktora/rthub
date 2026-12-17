@@ -1,0 +1,295 @@
+[
+  {
+    "slug": "lpj-akhir-tahun-bendahara-rt",
+    "title": "Panduan & Contoh LPJ Akhir Tahun Bendahara RT (Siap Rapat Warga)",
+    "metaTitle": "Contoh LPJ Akhir Tahun Bendahara RT & Format Laporan Kas 2026 | RT Hub",
+    "description": "Panduan lengkap menyusun LPJ akhir tahun bendahara RT tanpa lembur. Dilengkapi struktur wajib, contoh tabel rekap kas 12 bulan, dan cara ekspor otomatis di RT Hub.",
+    "keywords": "LPJ akhir tahun RT, laporan pertanggungjawaban bendahara RT, contoh laporan kas RT tahunan, aplikasi kas RT, RT Hub laporan kas RT",
+    "category": "LPJ & Akhir Tahun",
+    "readTime": "5 menit baca",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "author": "Tim Editorial RT Hub Indonesia",
+    "quickAnswer": "LPJ (Laporan Pertanggungjawaban) akhir tahun bendahara RT wajib memuat 4 elemen inti: saldo awal tahun, total pemasukan kas per kategori (iuran warga/IPL, sumbangan, denda), total pengeluaran operasional (kebersihan, keamanan, listrik, sosial), dan saldo akhir kas yang cocok dengan rekening bank serta uang tunai di tangan.",
+    "excerpt": "Desember adalah musim LPJ bendahara RT. Pelajari format laporan pertanggungjawaban tahunan yang rapi, transparan, dan tidak perlu direkonstruksi dari ingatan.",
+    "sections": [
+      {
+        "heading": "Mengapa LPJ Akhir Tahun Bendahara RT Sering Bikin Lembur?",
+        "paragraphs": [
+          "Setiap bulan Desember, bendahara RT menghadapi tantangan yang sama: menyusun Laporan Pertanggungjawaban (LPJ) keuangan selama 12 bulan penuh untuk rapat warga atau laporan ke RW.",
+          "Masalahnya, jika catatan iuran masih tersebar di buku tulis, tangkapan layar transfer di grup WhatsApp, dan nota belanja fisik yang sebagian sudah pudar, menyusun LPJ sering berubah menjadi proses rekonstruksi dari ingatan. Akibatnya, selisih Rp 50.000 saja bisa memakan waktu berjam-jam untuk dicari."
+        ]
+      },
+      {
+        "heading": "Struktur Wajib LPJ Keuangan RT Tahunan",
+        "paragraphs": [
+          "Agar laporan langsung dipahami warga dalam hitungan menit tanpa perdebatan panjang, susun LPJ bendahara RT dengan 5 bagian standar berikut:"
+        ],
+        "bullets": [
+          "<strong>Ringkasan Eksekutif (4 Angka Utama):</strong> Saldo awal 1 Januari, total pemasukan setahun, total pengeluaran setahun, dan saldo akhir 31 Desember.",
+          "<strong>Rincian Pemasukan per Pos:</strong> Iuran wajib/IPL bulanan, uang kas sosial/kematian, sumbangan donatur, dan kas kegiatan (misal 17 Agustus).",
+          "<strong>Rincian Pengeluaran per Pos:</strong> Gaji satpam/petugas sampah, listrik pos ronda & PJU, perawatan fasilitas umum, administrasi, dan dana sosial warga.",
+          "<strong>Rekonsiliasi Fisik & Bank:</strong> Pembuktian bahwa Saldo Akhir = Saldo Rekening Bank RT + Uang Tunai di Bendahara.",
+          "<strong>Daftar Rekap Kepatuhan Iuran & Tunggakan:</strong> Persentase warga lunas per bulan agar pengurus punya dasar evaluasi di tahun berikutnya."
+        ]
+      },
+      {
+        "heading": "Contoh Tabel Ringkasan LPJ Kas RT Tahunan",
+        "paragraphs": [
+          "Berikut contoh format tabel ringkasan LPJ 1 tahun yang paling mudah dibaca saat rapat pleno RT maupun dibagikan dalam format PDF ke grup WhatsApp:"
+        ],
+        "table": {
+          "headers": ["Pos Keuangan RT", "Total Setahun (Rp)", "Keterangan"],
+          "rows": [
+            ["Saldo Awal Kas (1 Jan 2026)", "12.500.000", "Sisa kas tahun sebelumnya (Bank + Tunai)"],
+            ["Total Pemasukan Iuran & Kas", "+78.600.000", "Iuran IPL 85 KK + Dana Sosial + Donasi"],
+            ["Total Pengeluaran Operasional", "-66.250.000", "Kebersihan, Keamanan, Listrik, Kegiatan"],
+            ["Saldo Akhir Kas (31 Des 2026)", "24.850.000", "Rekening RT: Rp 23.500.000 | Tunai: Rp 1.350.000"]
+          ]
+        }
+      },
+      {
+        "heading": "Cara Menyusun LPJ Otomatis Tanpa Rekap Manual dengan RT Hub",
+        "paragraphs": [
+          "Dengan aplikasi kas RT seperti <strong>RT Hub (rthub.id)</strong>, bendahara tidak perlu lagi merekap ulang di akhir tahun. Setiap pembayaran iuran warga via QRIS/transfer maupun tunai langsung masuk ke buku kas digital secara realtime.",
+          "Saat Desember tiba, bendahara cukup membuka <strong>Portal Pengurus RT Hub</strong> lalu klik ekspor laporan ke <strong>Excel atau PDF</strong>. Seluruh grafik arus kas, mutasi bulanan, dan daftar lunas/tunggakan langsung tersaji rapi siap dibagikan ke warga."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Kapan sebaiknya LPJ akhir tahun bendahara RT dibagikan ke warga?",
+        "a": "Idealnya draf LPJ dibagikan 3 hingga 7 hari sebelum rapat pleno akhir tahun (sekitar pertengahan atau akhir Desember) agar warga sempat membaca dan mengecek data pembayaran masing-masing sebelum rapat."
+      },
+      {
+        "q": "Apakah uang kas RT di aplikasi RT Hub dipotong biaya admin?",
+        "a": "Tidak. Di RT Hub, uang kas pokok RT 100% utuh langsung masuk ke rekening bank atau QRIS resmi milik bendahara RT masing-masing tanpa potongan."
+      },
+      {
+        "q": "Apakah laporan kas di RT Hub bisa diekspor ke Excel dan PDF untuk arsip kelurahan?",
+        "a": "Ya, paket RT Pro dilengkapi fitur ekspor buku kas dan laporan pertanggungjawaban (LPJ) ke format Excel dan PDF siap cetak."
+      }
+    ]
+  },
+  {
+    "slug": "contoh-laporan-kas-rt-1-halaman",
+    "title": "Contoh Laporan Kas RT 1 Halaman yang Langsung Dipercaya Warga",
+    "metaTitle": "Contoh Laporan Kas RT 1 Halaman: 4 Angka & 7 Kolom Wajib | RT Hub",
+    "description": "Format contoh laporan kas RT 1 halaman yang simpel, transparan, dan langsung dipercaya warga. Lengkap dengan 4 angka wajib dan 7 kolom standar pembukuan bendahara RT.",
+    "keywords": "contoh laporan kas RT 1 halaman, format laporan keuangan RT bulanan, pembukuan kas RT sederhana, laporan bendahara RT, aplikasi kas RT",
+    "category": "Template & Format",
+    "readTime": "4 menit baca",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "author": "Tim Editorial RT Hub Indonesia",
+    "quickAnswer": "Laporan kas RT 1 halaman yang paling efektif wajib menonjolkan 4 angka utama di bagian paling atas: Saldo Awal, Total Pemasukan, Total Pengeluaran, dan Saldo Akhir. Di bawahnya cukup tampilkan tabel mutasi 7 kolom (Tanggal, Uraian, Kategori, Metode, Masuk, Keluar, Saldo) agar bisa dibaca warga langsung dari layar HP.",
+    "excerpt": "Warga jarang punya waktu membaca laporan berlembar-lembar. Gunakan format laporan kas RT 1 halaman dengan 4 angka wajib yang langsung membangun kepercayaan.",
+    "sections": [
+      {
+        "heading": "4 Angka Wajib di Bagian Paling Atas Laporan Kas RT",
+        "paragraphs": [
+          "Ketika laporan keuangan RT dikirim ke grup WhatsApp, 90% warga membukanya lewat layar smartphone. Jika laporan terlalu panjang dan penuh istilah akuntansi rumit, warga justru malas membaca dan mudah salah paham.",
+          "Kuncinya adalah meletakkan <strong>4 angka wajib</strong> di kotak ringkasan paling atas halaman pertama:"
+        ],
+        "bullets": [
+          "<strong>1. Saldo Awal Bulan:</strong> Harus sama persis dengan saldo akhir bulan sebelumnya.",
+          "<strong>2. Total Pemasukan:</strong> Akumulasi iuran warga lunas dan pemasukan lain di bulan berjalan.",
+          "<strong>3. Total Pengeluaran:</strong> Seluruh biaya rutin dan insidental lingkungan.",
+          "<strong>4. Saldo Akhir Bulan:</strong> Hasil dari Saldo Awal + Pemasukan − Pengeluaran (lengkap dengan rincian posisi kas di Bank vs Tunai)."
+        ]
+      },
+      {
+        "heading": "Format Tabel 7 Kolom Standar Buku Kas RT",
+        "paragraphs": [
+          "Di bawah ringkasan 4 angka utama, gunakan tabel mutasi 7 kolom standar berikut agar setiap rupiah bisa ditelusuri dengan jelas:"
+        ],
+        "table": {
+          "headers": ["Tanggal", "Uraian Transaksi", "Kategori", "Metode", "Masuk (Rp)", "Keluar (Rp)", "Saldo (Rp)"],
+          "rows": [
+            ["01/12/2026", "Saldo Awal Desember 2026", "Saldo Awal", "Bank + Tunai", "-", "-", "20.300.000"],
+            ["05/12/2026", "Rekap Iuran IPL 64 KK (Tahap 1)", "Iuran Wajib", "QRIS / Transfer", "4.800.000", "-", "25.100.000"],
+            ["10/12/2026", "Honor Petugas Kebersihan", "Kebersihan", "Transfer", "-", "1.200.000", "23.900.000"],
+            ["12/12/2026", "Token Listrik Pos Ronda & PJU", "Utilitas", "QRIS", "-", "350.000", "23.550.000"],
+            ["15/12/2026", "Rekap Iuran IPL 18 KK (Tahap 2)", "Iuran Wajib", "Tunai Resi", "1.300.000", "-", "24.850.000"]
+          ]
+        }
+      },
+      {
+        "heading": "Otomatiskan Laporan 1 Halaman di RT Hub",
+        "paragraphs": [
+          "Di <strong>RT Hub</strong>, 4 angka wajib tersebut tampil secara otomatis di halaman utama aplikasi warga maupun dashboard bendahara. Setiap kali iuran masuk atau pengeluaran dicatat, saldo akhir terhitung otomatis tanpa risiko salah ketik rumus."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Apakah nama warga yang menunggak iuran sebaiknya ditampilkan di laporan 1 halaman?",
+        "a": "Untuk menjaga etika bertetangga, sebaiknya tampilkan status lunas/belum lunas berdasarkan Nomor Rumah/Blok atau kirim pengingat tunggakan secara privat melalui aplikasi agar tidak menyinggung perasaan warga."
+      },
+      {
+        "q": "Apakah RT Hub bisa mencatat iuran tunai sekaligus QRIS?",
+        "a": "Bisa. RT Hub mendukung pembayaran iuran otomatis lewat QRIS/Transfer bank sekaligus pencatatan pembayaran tunai lengkap dengan resi digital."
+      }
+    ]
+  },
+  {
+    "slug": "serah-terima-bendahara-rt",
+    "title": "Cara Serah Terima Bendahara RT Tanpa Drama & Data Tidak Hilang",
+    "metaTitle": "Panduan Serah Terima Bendahara RT: Checklist Berita Acara & Data Kas | RT Hub",
+    "description": "Ganti pengurus RT sering bikin data kas hilang dan memicu kecurigaan? Ikuti checklist serah terima bendahara RT yang rapi, transparan, dan bebas drama.",
+    "keywords": "serah terima bendahara RT, berita acara serah terima kas RT, ganti pengurus RT, manajemen data warga RT, aplikasi RT digital",
+    "category": "Tata Kelola RT",
+    "readTime": "4 menit baca",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "author": "Tim Editorial RT Hub Indonesia",
+    "quickAnswer": "Serah terima bendahara RT yang aman membutuhkan 4 dokumen: Berita Acara Serah Terima (BAST) yang ditandatangani pengurus lama, pengurus baru, dan Ketua RT; laporan saldo kas terakhir beserta bukti mutasi rekening bank; daftar piutang/tunggakan iuran warga; serta seluruh riwayat data kas yang tersimpan di sistem cloud agar tidak hilang saat laptop atau buku catatan berpindah tangan.",
+    "excerpt": "Pergantian periode pengurus RT sering menimbulkan drama karena file Excel tersimpan di laptop pribadi pengurus lama. Begini cara serah terima kas RT yang mulus.",
+    "sections": [
+      {
+        "heading": "Kenapa Pergantian Pengurus RT Sering Memicu Drama?",
+        "paragraphs": [
+          "Salah satu masalah klasik di lingkungan RT/RW adalah hilangnya riwayat data setiap kali masa bakti 3–5 tahun berakhir. Buku kas fisik rusak, file Excel lupa di-backup di komputer pribadi bendahara lama, atau catatan tunggakan warga tidak sinkron dengan pengakuan warga.",
+          "Akibatnya, pengurus baru harus mendata ulang dari nol dan sering muncul prasangka negatif terhadap pengurus sebelumnya."
+        ]
+      },
+      {
+        "heading": "Checklist Wajib Serah Terima Bendahara RT",
+        "paragraphs": [
+          "Pastikan 5 hal ini selesai diverifikasi sebelum menandatangani Berita Acara Serah Terima (BAST):"
+        ],
+        "bullets": [
+          "<strong>Cek Kecocokan Saldo Akhir:</strong> Bandingkan saldo akhir di buku kas dengan print-out mutasi rekening bank RT dan hitung fisik uang tunai di hadapan saksi (Ketua RT/RW).",
+          "<strong>Rekap Tunggakan & Iuran Dibayar di Muka:</strong> Catat warga yang masih menunggak serta warga yang sudah membayar iuran untuk beberapa bulan ke depan.",
+          "<strong>Serah Terima Akses Rekening & QRIS RT:</strong> Pastikan rekening atas nama lembaga RT (bukan pribadi) atau segera alihkan spesimen tanda tangan ke pengurus baru.",
+          "<strong>Inventaris Aset & Nota Fisik:</strong> Serahkan arsip nota pengeluaran 1 tahun terakhir beserta daftar aset lingkungan (tenda, sound system, CCTV, dll).",
+          "<strong>Alihkan Akses Sistem Digital:</strong> Jika menggunakan sistem cloud seperti RT Hub, cukup ubah hak akses role Bendahara ke pengurus baru—seluruh data KK, rumah, dan histori kas bertahun-tahun tetap utuh 100%."
+        ]
+      },
+      {
+        "heading": "Keuntungan Menyimpan Data RT di Sistem Cloud (RT Hub)",
+        "paragraphs": [
+          "Dengan <strong>RT Hub</strong>, memori kolektif lingkungan tidak lagi bergantung pada satu orang atau satu file Excel pribadi. Ketua RT cukup menetapkan akun pengurus baru di menu <strong>Struktur Pengurus</strong>, dan seluruh riwayat kas, daftar warga, serta jadwal ronda langsung siap dilanjutkan tanpa jeda."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Apakah riwayat data kas di RT Hub hilang jika pengurus RT berganti?",
+        "a": "Tidak. Seluruh data warga, KK, dan histori mutasi kas tersimpan aman di cloud milik akun RT tersebut dan langsung dapat diakses oleh pengurus periode berikutnya."
+      },
+      {
+        "q": "Siapa saja yang perlu menandatangani Berita Acara Serah Terima Kas RT?",
+        "a": "Minimal ditandatangani oleh Bendahara Lama (Pihak Pertama), Bendahara Baru (Pihak Kedua), dan diketahui oleh Ketua RT serta perwakilan warga/Ketua RW sebagai saksi."
+      }
+    ]
+  },
+  {
+    "slug": "cara-transparansi-kas-rt-whatsapp",
+    "title": "Warga Curiga Bukan Karena Angkanya Salah, Tapi Laporannya Telat",
+    "metaTitle": "Cara Transparansi Laporan Kas RT ke Grup WhatsApp Tanpa Ribet | RT Hub",
+    "description": "Kunci kepercayaan warga terhadap uang kas RT adalah ketepatan waktu dan kemudahan akses. Pelajari cara membagikan laporan kas RT transparan ke grup WhatsApp secara rutin.",
+    "keywords": "transparansi kas RT, laporan kas RT di grup WhatsApp, cara buat laporan kas RT transparan, aplikasi iuran warga, RT Hub",
+    "category": "Transparansi & Komunikasi",
+    "readTime": "4 menit baca",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "author": "Tim Editorial RT Hub Indonesia",
+    "quickAnswer": "Rasa curiga warga terhadap pengelolaan kas RT hampir selalu muncul karena laporan keuangan terlambat dibagikan atau sulit diakses, bukan semata karena nominalnya salah. Membagikan ringkasan kas secara rutin setiap tanggal 1–5 awal bulan ke grup WhatsApp—dan membuka akses mutasi realtime lewat aplikasi RT—terbukti langsung meningkatkan kesadaran warga membayar iuran tepat waktu.",
+    "excerpt": "Laporan kas yang telat 3 bulan sering memicu kasak-kusuk di grup warga. Pelajari ritme transparansi keuangan RT yang bikin warga tenang dan rajin bayar iuran.",
+    "sections": [
+      {
+        "heading": "Psikologi Transparansi di Lingkungan Bertetangga",
+        "paragraphs": [
+          "Menjadi bendahara RT adalah pekerjaan sosial tanpa gaji yang justru paling rawan terkena prasangka. Sering kali bendahara sudah sangat jujur, bahkan ikut menalangi biaya operasional RT, tetapi tetap dicurigai warga hanya karena laporan kas baru sempat dibagikan 3 bulan sekali.",
+          "Sebaliknya, ketika warga melihat laporan masuk tepat waktu dan mereka tahu ke mana setiap rupiah iuran digunakan (misal untuk lampu jalan, fogging, atau keamanan pos satpam), tingkat kepatuhan bayar iuran bulanan biasanya langsung naik drastis."
+        ]
+      },
+      {
+        "heading": "Template Pesan Share Laporan Kas RT ke Grup WhatsApp",
+        "paragraphs": [
+          "Agar rapi dan langsung terbaca di grup WhatsApp warga, gunakan format ringkas berikut setiap awal bulan (tanggal 1–5):"
+        ],
+        "bullets": [
+          "<strong>Salam & Periode:</strong> Assalamu'alaikum / Selamat pagi Bapak/Ibu warga RT [Nomor], berikut ringkasan Kas RT periode [Bulan Tahun].",
+          "<strong>4 Angka Utama:</strong> Saldo Awal, Total Pemasukan, Total Pengeluaran, Saldo Akhir.",
+          "<strong>Highlight Penggunaan Dana:</strong> Sebutkan 2–3 pengeluaran utama bulan ini (misal kebersihan, keamanan, perawatan taman).",
+          "<strong>Akses Detail Transparan:</strong> Lampirkan file PDF laporan 1 halaman dan arahkan warga untuk mengecek detail mutasi realtime langsung dari aplikasi <strong>RT Hub</strong>."
+        ]
+      },
+      {
+        "heading": "Mengapa Transparansi Realtime Mengurangi Beban Bendahara?",
+        "paragraphs": [
+          "Dengan <strong>RT Hub</strong>, warga tidak perlu lagi chat pribadi ke bendahara hanya untuk bertanya <em>'Pak, transferan saya kemarin sudah masuk belum?'</em> atau <em>'Saldo kas RT sekarang berapa?'</em>. Semua status lunas, resi pembayaran, dan buku kas publik sudah bisa dilihat langsung dari HP masing-masing warga 24 jam nonstop."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Seberapa sering laporan kas RT idealnya dibagikan ke grup WhatsApp?",
+        "a": "Paling ideal adalah 1 bulan sekali secara konsisten pada tanggal 1 hingga 5 setiap awal bulan, ditambah laporan pertanggungjawaban (LPJ) tahunan pada bulan Desember."
+      },
+      {
+        "q": "Apakah di RT Hub semua warga bisa melihat saldo kas RT?",
+        "a": "Ya, fitur Dashboard Buku Kas Transparan di RT Hub memungkinkan warga memantau ringkasan pemasukan, pengeluaran, dan saldo kas secara realtime sehingga meminimalkan kesalahpahaman."
+      }
+    ]
+  },
+  {
+    "slug": "excel-vs-aplikasi-kas-rt",
+    "title": "Template Excel vs Aplikasi Kas RT: Perbandingan Jujur untuk Pengurus",
+    "metaTitle": "Template Excel vs Aplikasi Kas RT: Mana yang Lebih Cocok? | RT Hub",
+    "description": "Masih bingung pakai template Excel kas RT gratis atau beralih ke aplikasi kas RT digital? Simak perbandingan jujur fitur, biaya, risiko error, dan transparansinya.",
+    "keywords": "template excel kas RT vs aplikasi, perbandingan aplikasi kas RT, software pembukuan RT, aplikasi pengelolaan RT terbaik, RT Hub",
+    "category": "Perbandingan & Tips",
+    "readTime": "5 menit baca",
+    "publishedAt": "2026-12-17",
+    "updatedAt": "2026-12-17",
+    "author": "Tim Editorial RT Hub Indonesia",
+    "quickAnswer": "Template Excel cocok untuk RT kecil (di bawah 25 KK) yang seluruh iurannya masih dibayar tunai dan tidak membutuhkan akses mandiri warga. Namun untuk RT atau cluster dengan 30+ KK yang menerima transfer/QRIS, aplikasi kas RT seperti RT Hub jauh lebih efisien karena bebas risiko rumus rusak, otomatis mengirim tagihan, dan warga bisa mengecek kas langsung dari HP.",
+    "excerpt": "Excel memang gratis, tetapi rumus sering rusak dan tidak punya notifikasi iuran. Ini perbandingan objektif kapan RT cukup pakai Excel dan kapan wajib naik kelas ke sistem digital.",
+    "sections": [
+      {
+        "heading": "Kelebihan & Keterbatasan Template Excel Kas RT",
+        "paragraphs": [
+          "Tidak bisa dipungkiri, Microsoft Excel atau Google Sheets adalah alat paling populer bagi bendahara RT karena gratis dan fleksibel. Namun seiring bertambahnya jumlah rumah (apalagi di perumahan/cluster modern dengan 50–200 KK), keterbatasan Excel mulai terasa berat:",
+          "Bendahara harus mengecek mutasi rekening satu per satu, mencocokkan bukti transfer WhatsApp secara manual, membuat kuitansi terpisah, dan sangat rentan terjadi salah ketik atau rumus <code>SUM</code> yang terhapus tidak sengaja."
+        ]
+      },
+      {
+        "heading": "Tabel Perbandingan Jujur: Excel vs Aplikasi Kas RT (RT Hub)",
+        "paragraphs": [
+          "Berikut perbandingan objektif berdasarkan 7 kriteria penting operasional pengurus RT:"
+        ],
+        "table": {
+          "headers": ["Kriteria", "Template Excel / Manual", "Aplikasi RT Hub (Cloud)"],
+          "rows": [
+            ["Biaya", "Gratis / Sekali beli template", "Gratis Bulan Ke-1, lalu Rp 99.000/bln per RT (~Rp 3.300/hari)"],
+            ["Risiko Rumus Rusak / Data Hilang", "Tinggi (file lokal di 1 laptop)", "Nol (perhitungan otomatis & tersimpan di Cloud)"],
+            ["Pembayaran Iuran QRIS & Resi", "Manual (cek screenshot WA satu-satu)", "Otomatis QRIS/Transfer (100% langsung masuk rekening RT)"],
+            ["Transparansi ke Warga", "Harus screenshot / ekspor manual", "Warga pantau kas & status iuran realtime di HP"],
+            ["Serah Terima Pengurus Baru", "Sering tercecer saat ganti periode", "Tinggal ganti role akun, histori tahunan tetap utuh"],
+            ["Fitur Tambahan Lingkungan", "Tidak ada (hanya hitung kas)", "Lengkap: Surat Pengantar, CCTV, Panic SOS, BMKG, Lapak UMKM"],
+            ["Ekspor LPJ Akhir Tahun", "Susun manual tiap Desember", "1 Klik ekspor laporan Excel & PDF siap cetak"]
+          ]
+        }
+      },
+      {
+        "heading": "Kapan RT Anda Sebaiknya Pindah dari Excel ke RT Hub?",
+        "paragraphs": [
+          "Jika lingkungan Anda sudah memiliki lebih dari 30 KK, mayoritas warga membayar iuran lewat transfer/QRIS, atau bendahara sering kehabisan waktu setiap akhir bulan untuk menagih dan merekap kas—saatnya mencoba <strong>RT Hub</strong>. Anda bisa menguji seluruh fitur dasar secara <strong>gratis di bulan pertama (Paket RT Basic)</strong> sebelum memutuskan lanjut ke RT Pro."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Berapa biaya langganan aplikasi RT Hub dibanding kompetitor?",
+        "a": "RT Hub menyediakan Paket RT Basic gratis selama bulan pertama pendaftaran. Setelah itu, Paket RT Pro hanya Rp 99.000 per bulan untuk seluruh warga dalam 1 RT (setara sekitar Rp 1.000–Rp 2.000 per rumah per bulan)."
+      },
+      {
+        "q": "Apakah warga yang senior / kurang paham teknologi bisa menggunakan RT Hub?",
+        "a": "Ya, antarmuka aplikasi Android RT Hub dirancang sederhana dengan tombol besar yang jelas, dan bendahara tetap bisa mencatat pembayaran tunai warga secara manual di portal pengurus."
+      }
+    ]
+  }
+]

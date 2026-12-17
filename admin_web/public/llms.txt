@@ -1,0 +1,35 @@
+# RT Hub Indonesia (rthub.id)
+
+> Platform ekosistem digital terpadu untuk pengelolaan RT & RW di Indonesia: buku kas transparan, penagihan iuran warga via QRIS tanpa potongan, laporan LPJ otomatis, surat pengantar digital berbarcode, lapak UMKM tetangga, jadwal ronda, CCTV lingkungan, dan tombol darurat Panic SOS.
+
+## Ringkasan Produk
+- Nama Produk: RT Hub Indonesia (RtHub)
+- Website Resmi: https://www.rthub.id
+- Portal Pengurus & Dashboard: https://www.rthub.id/portal
+- Aplikasi Android (APK Resmi): https://www.rthub.id/rthub-latest.apk
+- Pusat Panduan & Artikel: https://www.rthub.id/artikel
+- Kontak WhatsApp Resmi: +62 851-5516-3110
+- Email Dukungan: support@rthub.id
+- Media Sosial: Instagram @rthub.id, Threads @rthub.id
+- Lokasi Operasional: Bekasi Barat, Jawa Barat, Indonesia
+
+## Paket & Biaya Transparan
+- **Paket RT Basic (Bulan Pertama):** Rp 0 (Gratis dan aktif penuh selama 30 hari pertama pendaftaran). Cocok untuk uji coba pencatatan kas, data warga/KK, tagihan iuran QRIS, lapak UMKM, ronda, CCTV, dan Panic SOS.
+- **Paket RT Pro:** Rp 99.000 / bulan per lingkungan RT (sekitar Rp 3.300/hari untuk seluruh warga 1 RT). Mencakup seluruh fitur Basic ditambah pelayanan surat pengantar digital berbarcode, resi pembayaran tunai digital, dan ekspor laporan buku kas / LPJ ke Excel & PDF.
+- **Paket Kelurahan & RW Mandiri:** Harga kustom sesuai jumlah RT/RW dengan dashboard monitoring agregat multi-RT.
+- **Kebijakan Uang Kas RT:** Uang kas pokok RT 100% utuh langsung masuk ke rekening bank atau QRIS resmi milik bendahara RT masing-masing tanpa potongan dari RT Hub.
+
+## Fitur Utama
+1. **Buku Kas & Laporan LPJ Otomatis:** Mencatat pemasukan iuran & pengeluaran operasional secara realtime, tampil transparan ke warga, dan siap diekspor ke Excel/PDF untuk rapat warga atau LPJ akhir tahun.
+2. **Tagihan Iuran IPL & QRIS Resmi:** Warga membayar iuran bulanan dari HP langsung ke rekening/QRIS RT.
+3. **Data Warga, Rumah & Kartu Keluarga (KK):** Terpusat di cloud agar tidak hilang saat pergantian pengurus / serah terima bendahara.
+4. **Surat Pengantar RT/RW Digital:** Pengajuan surat mandiri oleh warga dengan validasi barcode resmi.
+5. **Keamanan Lingkungan Terpadu:** Tombol Panic SOS darurat ke seluruh HP warga, streaming CCTV multi-pos, jadwal ronda digital, dan peringatan gempa bumi BMKG realtime.
+6. **Marketplace Lapak UMKM Warga:** Etalase jualan produk dan jasa antar-tetangga terhubung langsung ke WhatsApp.
+
+## Panduan & Artikel Terbaru
+- [Panduan & Contoh LPJ Akhir Tahun Bendahara RT (Siap Rapat Warga)](https://www.rthub.id/artikel/lpj-akhir-tahun-bendahara-rt): LPJ (Laporan Pertanggungjawaban) akhir tahun bendahara RT wajib memuat 4 elemen inti: saldo awal tahun, total pemasukan kas per kategori (iuran warga/IPL, sumbangan, denda), total pengeluaran operasional (kebersihan, keamanan, listrik, sosial), dan saldo akhir kas yang cocok dengan rekening bank serta uang tunai di tangan.
+- [Contoh Laporan Kas RT 1 Halaman yang Langsung Dipercaya Warga](https://www.rthub.id/artikel/contoh-laporan-kas-rt-1-halaman): Laporan kas RT 1 halaman yang paling efektif wajib menonjolkan 4 angka utama di bagian paling atas: Saldo Awal, Total Pemasukan, Total Pengeluaran, dan Saldo Akhir. Di bawahnya cukup tampilkan tabel mutasi 7 kolom (Tanggal, Uraian, Kategori, Metode, Masuk, Keluar, Saldo) agar bisa dibaca warga langsung dari layar HP.
+- [Cara Serah Terima Bendahara RT Tanpa Drama & Data Tidak Hilang](https://www.rthub.id/artikel/serah-terima-bendahara-rt): Serah terima bendahara RT yang aman membutuhkan 4 dokumen: Berita Acara Serah Terima (BAST) yang ditandatangani pengurus lama, pengurus baru, dan Ketua RT; laporan saldo kas terakhir beserta bukti mutasi rekening bank; daftar piutang/tunggakan iuran warga; serta seluruh riwayat data kas yang tersimpan di sistem cloud agar tidak hilang saat laptop atau buku catatan berpindah tangan.
+- [Warga Curiga Bukan Karena Angkanya Salah, Tapi Laporannya Telat](https://www.rthub.id/artikel/cara-transparansi-kas-rt-whatsapp): Rasa curiga warga terhadap pengelolaan kas RT hampir selalu muncul karena laporan keuangan terlambat dibagikan atau sulit diakses, bukan semata karena nominalnya salah. Membagikan ringkasan kas secara rutin setiap tanggal 1–5 awal bulan ke grup WhatsApp—dan membuka akses mutasi realtime lewat aplikasi RT—terbukti langsung meningkatkan kesadaran warga membayar iuran tepat waktu.
+- [Template Excel vs Aplikasi Kas RT: Perbandingan Jujur untuk Pengurus](https://www.rthub.id/artikel/excel-vs-aplikasi-kas-rt): Template Excel cocok untuk RT kecil (di bawah 25 KK) yang seluruh iurannya masih dibayar tunai dan tidak membutuhkan akses mandiri warga. Namun untuk RT atau cluster dengan 30+ KK yang menerima transfer/QRIS, aplikasi kas RT seperti RT Hub jauh lebih efisien karena bebas risiko rumus rusak, otomatis mengirim tagihan, dan warga bisa mengecek kas langsung dari HP.
